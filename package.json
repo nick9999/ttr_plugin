@@ -1,0 +1,19 @@
+{
+  "name": "ttr-strategy-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ticket to Ride: Europe strategy assistant for Board Game Arena",
+  "scripts": {
+    "test": "node tests/map-data.test.js && node tests/ticket-data.test.js && node tests/graph.test.js",
+    "test:map": "node tests/map-data.test.js",
+    "test:tickets": "node tests/ticket-data.test.js",
+    "test:graph": "node tests/graph.test.js",
+    "test:bga": "node tests/bga-ground-truth.test.js",
+    "test:parser": "node tests/network-parser.test.js",
+    "test:dispatcher": "node tests/dispatcher.test.js",
+    "test:m2": "node tests/network-parser.test.js && node tests/dispatcher.test.js",
+    "test:conductor": "node tests/conductor.test.js",
+    "test:m3": "node tests/conductor.test.js",
+    "test:all": "node tests/map-data.test.js && node tests/ticket-data.test.js && node tests/graph.test.js && node tests/bga-ground-truth.test.js && node tests/network-parser.test.js && node tests/dispatcher.test.js && node tests/conductor.test.js"
+  }
+}

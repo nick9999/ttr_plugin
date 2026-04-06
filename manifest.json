@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "TTR Strategy Assistant",
+  "version": "1.0.0",
+  "description": "Ticket to Ride: Europe strategy assistant for Board Game Arena",
+  "permissions": ["storage"],
+  "host_permissions": ["*://*.boardgamearena.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.boardgamearena.com/*"],
+      "css": ["signal/signal.css"],
+      "js": [
+        "utils/constants.js",
+        "utils/graph.js",
+        "data/europe-map.js",
+        "data/europe-tickets.js",
+        "dispatcher/network-parser.js",
+        "dispatcher/dom-scraper.js",
+        "dispatcher/dispatcher.js",
+        "conductor/heuristic/route-planner.js",
+        "conductor/heuristic/card-evaluator.js",
+        "conductor/heuristic/blocking-detector.js",
+        "conductor/heuristic/heuristic-conductor.js",
+        "conductor/conductor.js",
+        "signal/signal.js",
+        "content/injector.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["content/page-script.js"],
+      "matches": ["*://*.boardgamearena.com/*"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}

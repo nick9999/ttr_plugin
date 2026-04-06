@@ -1,0 +1,7626 @@
+{
+    "_meta": {
+      "extractedAt": "2026-04-02T04:37:47.405Z",
+      "url": "https://boardgamearena.com/16/tickettorideeurope?table=830463540",
+      "gamedatasKeys": [
+        "map",
+        "players",
+        "claimedRoutes",
+        "builtStations",
+        "visibleTrainCards",
+        "handTrainCars",
+        "handDestinations",
+        "completedDestinations",
+        "trainCarDeckCount",
+        "destinationDeckCount",
+        "trainCarDeckMaxCount",
+        "destinationDeckMaxCount",
+        "isGlobetrotterBonusActive",
+        "isLongestPathBonusActive",
+        "showTurnOrder",
+        "lastTurn",
+        "gamestate",
+        "tablespeed",
+        "game_result_neutralized",
+        "neutralized_player_id",
+        "playerorder",
+        "gamestates",
+        "notifications",
+        "decision"
+      ],
+      "gameId": "unknown"
+    },
+    "routes": {
+      "1": {
+        "id": 1,
+        "number": 2,
+        "from": 8,
+        "to": 30,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 465,
+            "y": 517,
+            "angle": 118,
+            "top": false
+          },
+          {
+            "x": 495,
+            "y": 460,
+            "angle": 117,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "2": {
+        "id": 2,
+        "number": 3,
+        "from": 5,
+        "to": 18,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 703,
+            "y": 463,
+            "angle": 155,
+            "top": false
+          },
+          {
+            "x": 761,
+            "y": 436,
+            "angle": 155,
+            "top": false
+          },
+          {
+            "x": 820,
+            "y": 408,
+            "angle": 155,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "3": {
+        "id": 3,
+        "number": 1,
+        "from": 10,
+        "to": 44,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 998,
+            "y": 592,
+            "angle": 31,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "4": {
+        "id": 4,
+        "number": 3,
+        "from": 43,
+        "to": 45,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 1173,
+            "y": 318,
+            "angle": 116,
+            "top": false
+          },
+          {
+            "x": 1225,
+            "y": 279,
+            "angle": 168,
+            "top": false
+          },
+          {
+            "x": 1289,
+            "y": 291,
+            "angle": 32,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "5": {
+        "id": 5,
+        "number": 3,
+        "from": 21,
+        "to": 37,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 1454,
+            "y": 451,
+            "angle": 4,
+            "top": false
+          },
+          {
+            "x": 1515,
+            "y": 427,
+            "angle": 134,
+            "top": false
+          },
+          {
+            "x": 1529,
+            "y": 364,
+            "angle": 73,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "6": {
+        "id": 6,
+        "number": 3,
+        "from": 35,
+        "to": 46,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 937,
+            "y": 779,
+            "angle": 83,
+            "top": false
+          },
+          {
+            "x": 971,
+            "y": 836,
+            "angle": 36,
+            "top": false
+          },
+          {
+            "x": 1035,
+            "y": 846,
+            "angle": 162,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "7": {
+        "id": 7,
+        "number": 4,
+        "from": 25,
+        "to": 29,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 529,
+            "y": 789,
+            "angle": 27,
+            "top": false
+          },
+          {
+            "x": 464,
+            "y": 773,
+            "angle": 2,
+            "top": false
+          },
+          {
+            "x": 411,
+            "y": 809,
+            "angle": 111,
+            "top": false
+          },
+          {
+            "x": 377,
+            "y": 843,
+            "angle": 20,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "8": {
+        "id": 8,
+        "number": 3,
+        "from": 16,
+        "to": 39,
+        "color": 7,
+        "spaces": [
+          {
+            "x": 1677,
+            "y": 964,
+            "angle": 98,
+            "top": false
+          },
+          {
+            "x": 1686,
+            "y": 901,
+            "angle": 99,
+            "top": false
+          },
+          {
+            "x": 1695,
+            "y": 836,
+            "angle": 98,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "9": {
+        "id": 9,
+        "number": 2,
+        "from": 11,
+        "to": 22,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 52,
+            "y": 1051,
+            "angle": 65,
+            "top": false
+          },
+          {
+            "x": 104,
+            "y": 1091,
+            "angle": 12,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "10": {
+        "id": 10,
+        "number": 4,
+        "from": 29,
+        "to": 30,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 331,
+            "y": 780,
+            "angle": 125,
+            "top": false
+          },
+          {
+            "x": 363,
+            "y": 724,
+            "angle": 113,
+            "top": false
+          },
+          {
+            "x": 385,
+            "y": 661,
+            "angle": 107,
+            "top": false
+          },
+          {
+            "x": 398,
+            "y": 597,
+            "angle": 97,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "11": {
+        "id": 11,
+        "number": 2,
+        "from": 8,
+        "to": 18,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 542,
+            "y": 414,
+            "angle": 165,
+            "top": false
+          },
+          {
+            "x": 606,
+            "y": 431,
+            "angle": 45,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "12": {
+        "id": 12,
+        "number": 2,
+        "from": 5,
+        "to": 17,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 745,
+            "y": 339,
+            "angle": 7,
+            "top": false
+          },
+          {
+            "x": 809,
+            "y": 347,
+            "angle": 7,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "13": {
+        "id": 13,
+        "number": 4,
+        "from": 43,
+        "to": 44,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 991,
+            "y": 544,
+            "angle": 147,
+            "top": false
+          },
+          {
+            "x": 1042,
+            "y": 506,
+            "angle": 138,
+            "top": false
+          },
+          {
+            "x": 1087,
+            "y": 457,
+            "angle": 126,
+            "top": false
+          },
+          {
+            "x": 1123,
+            "y": 401,
+            "angle": 120,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "14": {
+        "id": 14,
+        "number": 4,
+        "from": 31,
+        "to": 45,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 1361,
+            "y": 267,
+            "angle": 126,
+            "top": false
+          },
+          {
+            "x": 1399,
+            "y": 214,
+            "angle": 126,
+            "top": false
+          },
+          {
+            "x": 1436,
+            "y": 162,
+            "angle": 126,
+            "top": false
+          },
+          {
+            "x": 1474,
+            "y": 110,
+            "angle": 126,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "15": {
+        "id": 15,
+        "number": 3,
+        "from": 12,
+        "to": 40,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 1238,
+            "y": 874,
+            "angle": 29,
+            "top": false
+          },
+          {
+            "x": 1294,
+            "y": 905,
+            "angle": 29,
+            "top": false
+          },
+          {
+            "x": 1351,
+            "y": 936,
+            "angle": 29,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "16": {
+        "id": 16,
+        "number": 2,
+        "from": 27,
+        "to": 42,
+        "color": 3,
+        "spaces": [
+          {
+            "x": 760,
+            "y": 601,
+            "angle": 79,
+            "top": false
+          },
+          {
+            "x": 773,
+            "y": 665,
+            "angle": 79,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "17": {
+        "id": 17,
+        "number": 2,
+        "from": 8,
+        "to": 14,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 398,
+            "y": 460,
+            "angle": 145,
+            "top": false
+          },
+          {
+            "x": 451,
+            "y": 422,
+            "angle": 144,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "18": {
+        "id": 18,
+        "number": 2,
+        "from": 17,
+        "to": 18,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 684,
+            "y": 422,
+            "angle": 155,
+            "top": false
+          },
+          {
+            "x": 715,
+            "y": 384,
+            "angle": 63,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "19": {
+        "id": 19,
+        "number": 3,
+        "from": 5,
+        "to": 44,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 868,
+            "y": 419,
+            "angle": 76,
+            "top": false
+          },
+          {
+            "x": 893,
+            "y": 479,
+            "angle": 63,
+            "top": false
+          },
+          {
+            "x": 928,
+            "y": 533,
+            "angle": 52,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "20": {
+        "id": 20,
+        "number": 4,
+        "from": 29,
+        "to": 30,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 421,
+            "y": 605,
+            "angle": 97,
+            "top": false
+          },
+          {
+            "x": 408,
+            "y": 669,
+            "angle": 106,
+            "top": false
+          },
+          {
+            "x": 385,
+            "y": 730,
+            "angle": 114,
+            "top": false
+          },
+          {
+            "x": 354,
+            "y": 788,
+            "angle": 126,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "21": {
+        "id": 21,
+        "number": 4,
+        "from": 3,
+        "to": 35,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 1115,
+            "y": 1033,
+            "angle": 3,
+            "top": false
+          },
+          {
+            "x": 1072,
+            "y": 1009,
+            "angle": 93,
+            "top": false
+          },
+          {
+            "x": 1075,
+            "y": 945,
+            "angle": 94,
+            "top": false
+          },
+          {
+            "x": 1079,
+            "y": 880,
+            "angle": 93,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "22": {
+        "id": 22,
+        "number": 4,
+        "from": 32,
+        "to": 45,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 1303,
+            "y": 271,
+            "angle": 32,
+            "top": false
+          },
+          {
+            "x": 1248,
+            "y": 237,
+            "angle": 33,
+            "top": false
+          },
+          {
+            "x": 1202,
+            "y": 186,
+            "angle": 68,
+            "top": false
+          },
+          {
+            "x": 1197,
+            "y": 121,
+            "angle": 101,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "23": {
+        "id": 23,
+        "number": 2,
+        "from": 19,
+        "to": 34,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 1692,
+            "y": 542,
+            "angle": 179,
+            "top": false
+          },
+          {
+            "x": 1712,
+            "y": 586,
+            "angle": 90,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "24": {
+        "id": 24,
+        "number": 2,
+        "from": 42,
+        "to": 47,
+        "color": 8,
+        "spaces": [
+          {
+            "x": 738,
+            "y": 705,
+            "angle": 29,
+            "top": false
+          },
+          {
+            "x": 681,
+            "y": 675,
+            "angle": 29,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "25": {
+        "id": 25,
+        "number": 2,
+        "from": 6,
+        "to": 14,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 231,
+            "y": 495,
+            "angle": 149,
+            "top": false
+          },
+          {
+            "x": 295,
+            "y": 475,
+            "angle": 178,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "26": {
+        "id": 26,
+        "number": 4,
+        "from": 15,
+        "to": 23,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 358,
+            "y": 274,
+            "angle": 67,
+            "top": false
+          },
+          {
+            "x": 333,
+            "y": 216,
+            "angle": 67,
+            "top": false
+          },
+          {
+            "x": 308,
+            "y": 158,
+            "angle": 67,
+            "top": false
+          },
+          {
+            "x": 283,
+            "y": 99,
+            "angle": 67,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "27": {
+        "id": 27,
+        "number": 3,
+        "from": 11,
+        "to": 24,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 190,
+            "y": 999,
+            "angle": 42,
+            "top": false
+          },
+          {
+            "x": 227,
+            "y": 1054,
+            "angle": 69,
+            "top": false
+          },
+          {
+            "x": 193,
+            "y": 1088,
+            "angle": 160,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "28": {
+        "id": 28,
+        "number": 3,
+        "from": 18,
+        "to": 30,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 507,
+            "y": 566,
+            "angle": 163,
+            "top": true
+          },
+          {
+            "x": 572,
+            "y": 540,
+            "angle": 150,
+            "top": false
+          },
+          {
+            "x": 621,
+            "y": 505,
+            "angle": 144,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "29": {
+        "id": 29,
+        "number": 3,
+        "from": 27,
+        "to": 44,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 788,
+            "y": 580,
+            "angle": 53,
+            "top": false
+          },
+          {
+            "x": 847,
+            "y": 610,
+            "angle": 4,
+            "top": false
+          },
+          {
+            "x": 910,
+            "y": 589,
+            "angle": 140,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "30": {
+        "id": 30,
+        "number": 2,
+        "from": 10,
+        "to": 46,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 971,
+            "y": 705,
+            "angle": 138,
+            "top": false
+          },
+          {
+            "x": 1012,
+            "y": 655,
+            "angle": 121,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "31": {
+        "id": 31,
+        "number": 2,
+        "from": 26,
+        "to": 37,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 1564,
+            "y": 321,
+            "angle": 6,
+            "top": false
+          },
+          {
+            "x": 1628,
+            "y": 303,
+            "angle": 142,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "32": {
+        "id": 32,
+        "number": 3,
+        "from": 2,
+        "to": 38,
+        "color": 5,
+        "spaces": [
+          {
+            "x": 1363,
+            "y": 1100,
+            "angle": 3,
+            "top": false
+          },
+          {
+            "x": 1427,
+            "y": 1099,
+            "angle": 174,
+            "top": false
+          },
+          {
+            "x": 1491,
+            "y": 1079,
+            "angle": 152,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "33": {
+        "id": 33,
+        "number": 3,
+        "from": 22,
+        "to": 24,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 30,
+            "y": 961,
+            "angle": 90,
+            "top": false
+          },
+          {
+            "x": 49,
+            "y": 918,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 114,
+            "y": 939,
+            "angle": 35,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "34": {
+        "id": 34,
+        "number": 4,
+        "from": 6,
+        "to": 29,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 312,
+            "y": 731,
+            "angle": 90,
+            "top": false
+          },
+          {
+            "x": 308,
+            "y": 667,
+            "angle": 83,
+            "top": false
+          },
+          {
+            "x": 285,
+            "y": 604,
+            "angle": 56,
+            "top": false
+          },
+          {
+            "x": 236,
+            "y": 563,
+            "angle": 21,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "35": {
+        "id": 35,
+        "number": 1,
+        "from": 14,
+        "to": 30,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 387,
+            "y": 511,
+            "angle": 46,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "36": {
+        "id": 36,
+        "number": 2,
+        "from": 18,
+        "to": 27,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 669,
+            "y": 510,
+            "angle": 74,
+            "top": false
+          },
+          {
+            "x": 701,
+            "y": 548,
+            "angle": 163,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "37": {
+        "id": 37,
+        "number": 4,
+        "from": 5,
+        "to": 43,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 897,
+            "y": 349,
+            "angle": 161,
+            "top": false
+          },
+          {
+            "x": 962,
+            "y": 334,
+            "angle": 173,
+            "top": false
+          },
+          {
+            "x": 1027,
+            "y": 330,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1091,
+            "y": 334,
+            "angle": 9,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "38": {
+        "id": 38,
+        "number": 3,
+        "from": 10,
+        "to": 35,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 1052,
+            "y": 662,
+            "angle": 82,
+            "top": false
+          },
+          {
+            "x": 1060,
+            "y": 725,
+            "angle": 81,
+            "top": false
+          },
+          {
+            "x": 1069,
+            "y": 789,
+            "angle": 81,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "39": {
+        "id": 39,
+        "number": 3,
+        "from": 3,
+        "to": 40,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 1164,
+            "y": 881,
+            "angle": 133,
+            "top": false
+          },
+          {
+            "x": 1138,
+            "y": 942,
+            "angle": 97,
+            "top": false
+          },
+          {
+            "x": 1150,
+            "y": 1007,
+            "angle": 63,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "40": {
+        "id": 40,
+        "number": 2,
+        "from": 25,
+        "to": 47,
+        "color": 1,
+        "spaces": [
+          {
+            "x": 631,
+            "y": 700,
+            "angle": 104,
+            "top": false
+          },
+          {
+            "x": 615,
+            "y": 762,
+            "angle": 104,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "41": {
+        "id": 41,
+        "number": 2,
+        "from": 4,
+        "to": 24,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 228,
+            "y": 979,
+            "angle": 2,
+            "top": false
+          },
+          {
+            "x": 293,
+            "y": 981,
+            "angle": 3,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "42": {
+        "id": 42,
+        "number": 2,
+        "from": 8,
+        "to": 30,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 445,
+            "y": 506,
+            "angle": 117,
+            "top": false
+          },
+          {
+            "x": 474,
+            "y": 450,
+            "angle": 118,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "43": {
+        "id": 43,
+        "number": 3,
+        "from": 1,
+        "to": 17,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 543,
+            "y": 282,
+            "angle": 104,
+            "top": false
+          },
+          {
+            "x": 590,
+            "y": 272,
+            "angle": 13,
+            "top": false
+          },
+          {
+            "x": 646,
+            "y": 308,
+            "angle": 51,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "44": {
+        "id": 44,
+        "number": 3,
+        "from": 20,
+        "to": 41,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 831,
+            "y": 117,
+            "angle": 134,
+            "top": false
+          },
+          {
+            "x": 878,
+            "y": 72,
+            "angle": 139,
+            "top": false
+          },
+          {
+            "x": 931,
+            "y": 35,
+            "angle": 152,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "45": {
+        "id": 45,
+        "number": 3,
+        "from": 37,
+        "to": 45,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 1379,
+            "y": 280,
+            "angle": 126,
+            "top": true
+          },
+          {
+            "x": 1422,
+            "y": 257,
+            "angle": 36,
+            "top": false
+          },
+          {
+            "x": 1474,
+            "y": 295,
+            "angle": 36,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "46": {
+        "id": 46,
+        "number": 4,
+        "from": 5,
+        "to": 43,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 900,
+            "y": 374,
+            "angle": 161,
+            "top": false
+          },
+          {
+            "x": 964,
+            "y": 360,
+            "angle": 172,
+            "top": false
+          },
+          {
+            "x": 1028,
+            "y": 355,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1093,
+            "y": 360,
+            "angle": 9,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "47": {
+        "id": 47,
+        "number": 3,
+        "from": 9,
+        "to": 12,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 1373,
+            "y": 904,
+            "angle": 68,
+            "top": false
+          },
+          {
+            "x": 1348,
+            "y": 845,
+            "angle": 67,
+            "top": false
+          },
+          {
+            "x": 1322,
+            "y": 785,
+            "angle": 67,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "48": {
+        "id": 48,
+        "number": 2,
+        "from": 27,
+        "to": 47,
+        "color": 4,
+        "spaces": [
+          {
+            "x": 673,
+            "y": 621,
+            "angle": 138,
+            "top": false
+          },
+          {
+            "x": 721,
+            "y": 577,
+            "angle": 139,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "49": {
+        "id": 49,
+        "number": 3,
+        "from": 6,
+        "to": 30,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 241,
+            "y": 535,
+            "angle": 6,
+            "top": false
+          },
+          {
+            "x": 305,
+            "y": 542,
+            "angle": 6,
+            "top": false
+          },
+          {
+            "x": 370,
+            "y": 550,
+            "angle": 7,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "50": {
+        "id": 50,
+        "number": 4,
+        "from": 15,
+        "to": 23,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 338,
+            "y": 284,
+            "angle": 67,
+            "top": true
+          },
+          {
+            "x": 313,
+            "y": 225,
+            "angle": 67,
+            "top": true
+          },
+          {
+            "x": 288,
+            "y": 167,
+            "angle": 67,
+            "top": true
+          },
+          {
+            "x": 263,
+            "y": 108,
+            "angle": 67,
+            "top": true
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "51": {
+        "id": 51,
+        "number": 3,
+        "from": 24,
+        "to": 29,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 175,
+            "y": 926,
+            "angle": 129,
+            "top": false
+          },
+          {
+            "x": 217,
+            "y": 879,
+            "angle": 135,
+            "top": false
+          },
+          {
+            "x": 269,
+            "y": 837,
+            "angle": 147,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "52": {
+        "id": 52,
+        "number": 2,
+        "from": 33,
+        "to": 42,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 803,
+            "y": 823,
+            "angle": 79,
+            "top": false
+          },
+          {
+            "x": 791,
+            "y": 759,
+            "angle": 79,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "53": {
+        "id": 53,
+        "number": 3,
+        "from": 2,
+        "to": 16,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 1573,
+            "y": 1073,
+            "angle": 31,
+            "top": false
+          },
+          {
+            "x": 1637,
+            "y": 1084,
+            "angle": 171,
+            "top": true
+          },
+          {
+            "x": 1677,
+            "y": 1057,
+            "angle": 80,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "54": {
+        "id": 54,
+        "number": 3,
+        "from": 13,
+        "to": 32,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 1068,
+            "y": 186,
+            "angle": 108,
+            "top": false
+          },
+          {
+            "x": 1099,
+            "y": 128,
+            "angle": 127,
+            "top": false
+          },
+          {
+            "x": 1152,
+            "y": 90,
+            "angle": 160,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "55": {
+        "id": 55,
+        "number": 1,
+        "from": 1,
+        "to": 8,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 517,
+            "y": 367,
+            "angle": 114,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "56": {
+        "id": 56,
+        "number": 3,
+        "from": 5,
+        "to": 18,
+        "color": 6,
+        "spaces": [
+          {
+            "x": 694,
+            "y": 443,
+            "angle": 154,
+            "top": false
+          },
+          {
+            "x": 753,
+            "y": 416,
+            "angle": 153,
+            "top": false
+          },
+          {
+            "x": 811,
+            "y": 388,
+            "angle": 154,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "57": {
+        "id": 57,
+        "number": 2,
+        "from": 1,
+        "to": 18,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 576,
+            "y": 368,
+            "angle": 45,
+            "top": false
+          },
+          {
+            "x": 621,
+            "y": 413,
+            "angle": 45,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "58": {
+        "id": 58,
+        "number": 3,
+        "from": 18,
+        "to": 30,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 608,
+            "y": 483,
+            "angle": 144,
+            "top": true
+          },
+          {
+            "x": 560,
+            "y": 519,
+            "angle": 150,
+            "top": false
+          },
+          {
+            "x": 495,
+            "y": 545,
+            "angle": 162,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "59": {
+        "id": 59,
+        "number": 2,
+        "from": 7,
+        "to": 33,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 854,
+            "y": 853,
+            "angle": 173,
+            "top": false
+          },
+          {
+            "x": 914,
+            "y": 877,
+            "angle": 50,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "60": {
+        "id": 60,
+        "number": 4,
+        "from": 26,
+        "to": 31,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 1541,
+            "y": 81,
+            "angle": 19,
+            "top": false
+          },
+          {
+            "x": 1599,
+            "y": 113,
+            "angle": 40,
+            "top": false
+          },
+          {
+            "x": 1640,
+            "y": 165,
+            "angle": 63,
+            "top": false
+          },
+          {
+            "x": 1658,
+            "y": 228,
+            "angle": 85,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "61": {
+        "id": 61,
+        "number": 4,
+        "from": 9,
+        "to": 36,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 1517,
+            "y": 722,
+            "angle": 51,
+            "top": false
+          },
+          {
+            "x": 1465,
+            "y": 681,
+            "angle": 26,
+            "top": false
+          },
+          {
+            "x": 1398,
+            "y": 675,
+            "angle": 166,
+            "top": false
+          },
+          {
+            "x": 1340,
+            "y": 707,
+            "angle": 137,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "62": {
+        "id": 62,
+        "number": 1,
+        "from": 10,
+        "to": 44,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 985,
+            "y": 611,
+            "angle": 31,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "63": {
+        "id": 63,
+        "number": 3,
+        "from": 20,
+        "to": 41,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 846,
+            "y": 134,
+            "angle": 134,
+            "top": false
+          },
+          {
+            "x": 892,
+            "y": 89,
+            "angle": 139,
+            "top": false
+          },
+          {
+            "x": 946,
+            "y": 53,
+            "angle": 152,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "64": {
+        "id": 64,
+        "number": 3,
+        "from": 24,
+        "to": 29,
+        "color": 2,
+        "spaces": [
+          {
+            "x": 285,
+            "y": 853,
+            "angle": 146,
+            "top": false
+          },
+          {
+            "x": 234,
+            "y": 894,
+            "angle": 135,
+            "top": false
+          },
+          {
+            "x": 192,
+            "y": 942,
+            "angle": 128,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "65": {
+        "id": 65,
+        "number": 2,
+        "from": 14,
+        "to": 23,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 345,
+            "y": 366,
+            "angle": 96,
+            "top": false
+          },
+          {
+            "x": 339,
+            "y": 430,
+            "angle": 94,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "66": {
+        "id": 66,
+        "number": 2,
+        "from": 14,
+        "to": 23,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 368,
+            "y": 368,
+            "angle": 96,
+            "top": false
+          },
+          {
+            "x": 361,
+            "y": 432,
+            "angle": 95,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "67": {
+        "id": 67,
+        "number": 2,
+        "from": 1,
+        "to": 23,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 416,
+            "y": 320,
+            "angle": 181,
+            "top": false
+          },
+          {
+            "x": 482,
+            "y": 324,
+            "angle": 182,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 2,
+        "canPayWithAnySetOfCards": null
+      },
+      "68": {
+        "id": 68,
+        "number": 3,
+        "from": 17,
+        "to": 20,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 695,
+            "y": 293,
+            "angle": 125,
+            "top": false
+          },
+          {
+            "x": 730,
+            "y": 238,
+            "angle": 125,
+            "top": false
+          },
+          {
+            "x": 766,
+            "y": 185,
+            "angle": 124,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "69": {
+        "id": 69,
+        "number": 3,
+        "from": 17,
+        "to": 20,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 713,
+            "y": 306,
+            "angle": 124,
+            "top": false
+          },
+          {
+            "x": 748,
+            "y": 251,
+            "angle": 124,
+            "top": false
+          },
+          {
+            "x": 785,
+            "y": 197,
+            "angle": 124,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "70": {
+        "id": 70,
+        "number": 4,
+        "from": 5,
+        "to": 13,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 863,
+            "y": 313,
+            "angle": 99,
+            "top": false
+          },
+          {
+            "x": 889,
+            "y": 252,
+            "angle": 126,
+            "top": false
+          },
+          {
+            "x": 946,
+            "y": 216,
+            "angle": 168,
+            "top": false
+          },
+          {
+            "x": 1013,
+            "y": 216,
+            "angle": 13,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "71": {
+        "id": 71,
+        "number": 2,
+        "from": 13,
+        "to": 43,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1095,
+            "y": 252,
+            "angle": 32,
+            "top": false
+          },
+          {
+            "x": 1131,
+            "y": 306,
+            "angle": 76,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "72": {
+        "id": 72,
+        "number": 4,
+        "from": 31,
+        "to": 32,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1247,
+            "y": 74,
+            "angle": 0,
+            "top": false
+          },
+          {
+            "x": 1315,
+            "y": 75,
+            "angle": 179,
+            "top": false
+          },
+          {
+            "x": 1379,
+            "y": 74,
+            "angle": 179,
+            "top": false
+          },
+          {
+            "x": 1441,
+            "y": 74,
+            "angle": 0,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "73": {
+        "id": 73,
+        "number": 2,
+        "from": 21,
+        "to": 45,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1378,
+            "y": 339,
+            "angle": 37,
+            "top": false
+          },
+          {
+            "x": 1406,
+            "y": 397,
+            "angle": 91,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "74": {
+        "id": 74,
+        "number": 4,
+        "from": 21,
+        "to": 43,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1172,
+            "y": 386,
+            "angle": 47,
+            "top": false
+          },
+          {
+            "x": 1227,
+            "y": 423,
+            "angle": 23,
+            "top": false
+          },
+          {
+            "x": 1290,
+            "y": 432,
+            "angle": 176,
+            "top": false
+          },
+          {
+            "x": 1356,
+            "y": 431,
+            "angle": 5,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "75": {
+        "id": 75,
+        "number": 4,
+        "from": 19,
+        "to": 21,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1421,
+            "y": 492,
+            "angle": 68,
+            "top": false
+          },
+          {
+            "x": 1464,
+            "y": 542,
+            "angle": 31,
+            "top": false
+          },
+          {
+            "x": 1529,
+            "y": 561,
+            "angle": 182,
+            "top": false
+          },
+          {
+            "x": 1593,
+            "y": 553,
+            "angle": 163,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "76": {
+        "id": 76,
+        "number": 4,
+        "from": 19,
+        "to": 26,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1672,
+            "y": 503,
+            "angle": 133,
+            "top": false
+          },
+          {
+            "x": 1703,
+            "y": 446,
+            "angle": 107,
+            "top": false
+          },
+          {
+            "x": 1708,
+            "y": 379,
+            "angle": 82,
+            "top": false
+          },
+          {
+            "x": 1687,
+            "y": 316,
+            "angle": 64,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "77": {
+        "id": 77,
+        "number": 4,
+        "from": 34,
+        "to": 36,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1664,
+            "y": 623,
+            "angle": 9,
+            "top": false
+          },
+          {
+            "x": 1600,
+            "y": 615,
+            "angle": 9,
+            "top": false
+          },
+          {
+            "x": 1574,
+            "y": 655,
+            "angle": 99,
+            "top": false
+          },
+          {
+            "x": 1563,
+            "y": 719,
+            "angle": 99,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "78": {
+        "id": 78,
+        "number": 2,
+        "from": 34,
+        "to": 39,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1708,
+            "y": 678,
+            "angle": 94,
+            "top": false
+          },
+          {
+            "x": 1705,
+            "y": 742,
+            "angle": 93,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "79": {
+        "id": 79,
+        "number": 2,
+        "from": 36,
+        "to": 39,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1655,
+            "y": 782,
+            "angle": 9,
+            "top": false
+          },
+          {
+            "x": 1592,
+            "y": 772,
+            "angle": 9,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "80": {
+        "id": 80,
+        "number": 4,
+        "from": 16,
+        "to": 36,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1553,
+            "y": 811,
+            "angle": 90,
+            "top": false
+          },
+          {
+            "x": 1557,
+            "y": 876,
+            "angle": 81,
+            "top": false
+          },
+          {
+            "x": 1580,
+            "y": 936,
+            "angle": 55,
+            "top": false
+          },
+          {
+            "x": 1626,
+            "y": 982,
+            "angle": 35,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 2,
+        "canPayWithAnySetOfCards": null
+      },
+      "81": {
+        "id": 81,
+        "number": 4,
+        "from": 12,
+        "to": 36,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1528,
+            "y": 810,
+            "angle": 90,
+            "top": false
+          },
+          {
+            "x": 1506,
+            "y": 873,
+            "angle": 129,
+            "top": false
+          },
+          {
+            "x": 1463,
+            "y": 897,
+            "angle": 217,
+            "top": false
+          },
+          {
+            "x": 1419,
+            "y": 921,
+            "angle": 127,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 2,
+        "canPayWithAnySetOfCards": null
+      },
+      "82": {
+        "id": 82,
+        "number": 4,
+        "from": 9,
+        "to": 21,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1369,
+            "y": 504,
+            "angle": 108,
+            "top": false
+          },
+          {
+            "x": 1348,
+            "y": 567,
+            "angle": 108,
+            "top": false
+          },
+          {
+            "x": 1328,
+            "y": 627,
+            "angle": 108,
+            "top": false
+          },
+          {
+            "x": 1309,
+            "y": 688,
+            "angle": 109,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "83": {
+        "id": 83,
+        "number": 6,
+        "from": 28,
+        "to": 38,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1267,
+            "y": 1097,
+            "angle": 0,
+            "top": false
+          },
+          {
+            "x": 1202,
+            "y": 1097,
+            "angle": 1,
+            "top": false
+          },
+          {
+            "x": 1136,
+            "y": 1095,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1073,
+            "y": 1095,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1007,
+            "y": 1095,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 942,
+            "y": 1094,
+            "angle": 180,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 2,
+        "canPayWithAnySetOfCards": null
+      },
+      "84": {
+        "id": 84,
+        "number": 2,
+        "from": 3,
+        "to": 38,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1275,
+            "y": 1061,
+            "angle": 25,
+            "top": false
+          },
+          {
+            "x": 1210,
+            "y": 1049,
+            "angle": 180,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "85": {
+        "id": 85,
+        "number": 4,
+        "from": 3,
+        "to": 7,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1121,
+            "y": 1062,
+            "angle": 173,
+            "top": false
+          },
+          {
+            "x": 1054,
+            "y": 1056,
+            "angle": 21,
+            "top": false
+          },
+          {
+            "x": 1007,
+            "y": 1011,
+            "angle": 67,
+            "top": false
+          },
+          {
+            "x": 981,
+            "y": 951,
+            "angle": 67,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "86": {
+        "id": 86,
+        "number": 3,
+        "from": 7,
+        "to": 28,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 959,
+            "y": 959,
+            "angle": 67,
+            "top": true
+          },
+          {
+            "x": 946,
+            "y": 1021,
+            "angle": 135,
+            "top": false
+          },
+          {
+            "x": 903,
+            "y": 1072,
+            "angle": 130,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "87": {
+        "id": 87,
+        "number": 4,
+        "from": 28,
+        "to": 33,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 885,
+            "y": 1058,
+            "angle": 128,
+            "top": false
+          },
+          {
+            "x": 906,
+            "y": 996,
+            "angle": 91,
+            "top": false
+          },
+          {
+            "x": 886,
+            "y": 933,
+            "angle": 53,
+            "top": false
+          },
+          {
+            "x": 838,
+            "y": 890,
+            "angle": 29,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 1,
+        "canPayWithAnySetOfCards": null
+      },
+      "88": {
+        "id": 88,
+        "number": 2,
+        "from": 42,
+        "to": 46,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 827,
+            "y": 696,
+            "angle": 165,
+            "top": false
+          },
+          {
+            "x": 892,
+            "y": 706,
+            "angle": 214,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "89": {
+        "id": 89,
+        "number": 2,
+        "from": 44,
+        "to": 46,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 935,
+            "y": 682,
+            "angle": 95,
+            "top": false
+          },
+          {
+            "x": 940,
+            "y": 617,
+            "angle": 94,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "90": {
+        "id": 90,
+        "number": 4,
+        "from": 25,
+        "to": 30,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 567,
+            "y": 774,
+            "angle": 55,
+            "top": false
+          },
+          {
+            "x": 518,
+            "y": 730,
+            "angle": 30,
+            "top": false
+          },
+          {
+            "x": 467,
+            "y": 686,
+            "angle": 55,
+            "top": false
+          },
+          {
+            "x": 446,
+            "y": 623,
+            "angle": 87,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "91": {
+        "id": 91,
+        "number": 4,
+        "from": 4,
+        "to": 25,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 537,
+            "y": 837,
+            "angle": 160,
+            "top": false
+          },
+          {
+            "x": 478,
+            "y": 864,
+            "angle": 149,
+            "top": false
+          },
+          {
+            "x": 426,
+            "y": 903,
+            "angle": 139,
+            "top": false
+          },
+          {
+            "x": 381,
+            "y": 949,
+            "angle": 132,
+            "top": false
+          }
+        ],
+        "tunnel": false,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "92": {
+        "id": 92,
+        "number": 3,
+        "from": 30,
+        "to": 47,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 481,
+            "y": 614,
+            "angle": 59,
+            "top": false
+          },
+          {
+            "x": 529,
+            "y": 652,
+            "angle": 27,
+            "top": false
+          },
+          {
+            "x": 593,
+            "y": 665,
+            "angle": 0,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "93": {
+        "id": 93,
+        "number": 4,
+        "from": 25,
+        "to": 33,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 635,
+            "y": 797,
+            "angle": 144,
+            "top": false
+          },
+          {
+            "x": 687,
+            "y": 759,
+            "angle": 144,
+            "top": false
+          },
+          {
+            "x": 730,
+            "y": 781,
+            "angle": 52,
+            "top": false
+          },
+          {
+            "x": 768,
+            "y": 832,
+            "angle": 53,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "94": {
+        "id": 94,
+        "number": 2,
+        "from": 35,
+        "to": 40,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1125,
+            "y": 811,
+            "angle": 153,
+            "top": false
+          },
+          {
+            "x": 1172,
+            "y": 810,
+            "angle": 64,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "95": {
+        "id": 95,
+        "number": 2,
+        "from": 9,
+        "to": 40,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1241,
+            "y": 829,
+            "angle": 165,
+            "top": false
+          },
+          {
+            "x": 1283,
+            "y": 779,
+            "angle": 96,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "96": {
+        "id": 96,
+        "number": 4,
+        "from": 9,
+        "to": 10,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1085,
+            "y": 629,
+            "angle": 29,
+            "top": false
+          },
+          {
+            "x": 1142,
+            "y": 660,
+            "angle": 25,
+            "top": false
+          },
+          {
+            "x": 1199,
+            "y": 690,
+            "angle": 27,
+            "top": false
+          },
+          {
+            "x": 1256,
+            "y": 720,
+            "angle": 27,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "97": {
+        "id": 97,
+        "number": 2,
+        "from": 12,
+        "to": 38,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1334,
+            "y": 1051,
+            "angle": 117,
+            "top": false
+          },
+          {
+            "x": 1364,
+            "y": 994,
+            "angle": 117,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "98": {
+        "id": 98,
+        "number": 2,
+        "from": 2,
+        "to": 12,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1433,
+            "y": 982,
+            "angle": 36,
+            "top": false
+          },
+          {
+            "x": 1490,
+            "y": 1025,
+            "angle": 36,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "99": {
+        "id": 99,
+        "number": 6,
+        "from": 10,
+        "to": 21,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1064,
+            "y": 573,
+            "angle": 133,
+            "top": false
+          },
+          {
+            "x": 1112,
+            "y": 530,
+            "angle": 145,
+            "top": false
+          },
+          {
+            "x": 1170,
+            "y": 496,
+            "angle": 153,
+            "top": false
+          },
+          {
+            "x": 1228,
+            "y": 470,
+            "angle": 160,
+            "top": false
+          },
+          {
+            "x": 1292,
+            "y": 457,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1358,
+            "y": 458,
+            "angle": 4,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "100": {
+        "id": 100,
+        "number": 8,
+        "from": 31,
+        "to": 41,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 1018,
+            "y": 58,
+            "angle": 52,
+            "top": true
+          },
+          {
+            "x": 1065,
+            "y": 48,
+            "angle": 142,
+            "top": false
+          },
+          {
+            "x": 1128,
+            "y": 27,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1193,
+            "y": 27,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1258,
+            "y": 27,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1322,
+            "y": 27,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1386,
+            "y": 27,
+            "angle": 180,
+            "top": false
+          },
+          {
+            "x": 1450,
+            "y": 39,
+            "angle": 22,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      },
+      "101": {
+        "id": 101,
+        "number": 2,
+        "from": 4,
+        "to": 29,
+        "color": 0,
+        "spaces": [
+          {
+            "x": 331,
+            "y": 873,
+            "angle": 84,
+            "top": false
+          },
+          {
+            "x": 338,
+            "y": 938,
+            "angle": 85,
+            "top": false
+          }
+        ],
+        "tunnel": true,
+        "locomotives": 0,
+        "canPayWithAnySetOfCards": null
+      }
+    },
+    "tickets": null,
+    "cards": null,
+    "rawGamedatas": {
+      "map": {
+        "code": "europe",
+        "cities": {
+          "1": {
+            "id": 1,
+            "name": "Amsterdam",
+            "x": 537,
+            "y": 327
+          },
+          "2": {
+            "id": 2,
+            "name": "Angora",
+            "x": 1528,
+            "y": 1051
+          },
+          "3": {
+            "id": 3,
+            "name": "Athina",
+            "x": 1165,
+            "y": 1050
+          },
+          "4": {
+            "id": 4,
+            "name": "Barcelona",
+            "x": 345,
+            "y": 986
+          },
+          "5": {
+            "id": 5,
+            "name": "Berlin",
+            "x": 854,
+            "y": 369
+          },
+          "6": {
+            "id": 6,
+            "name": "Brest",
+            "x": 192,
+            "y": 529
+          },
+          "7": {
+            "id": 7,
+            "name": "Brindisi",
+            "x": 948,
+            "y": 914
+          },
+          "8": {
+            "id": 8,
+            "name": "Bruxelles",
+            "x": 498,
+            "y": 410
+          },
+          "9": {
+            "id": 9,
+            "name": "Bucuresti",
+            "x": 1304,
+            "y": 739
+          },
+          "10": {
+            "id": 10,
+            "name": "Budapest",
+            "x": 1039,
+            "y": 616
+          },
+          "11": {
+            "id": 11,
+            "name": "Cadiz",
+            "x": 148,
+            "y": 1099
+          },
+          "12": {
+            "id": 12,
+            "name": "Constantinople",
+            "x": 1393,
+            "y": 956
+          },
+          "13": {
+            "id": 13,
+            "name": "Danzig",
+            "x": 1054,
+            "y": 231
+          },
+          "14": {
+            "id": 14,
+            "name": "Dieppe",
+            "x": 349,
+            "y": 479
+          },
+          "15": {
+            "id": 15,
+            "name": "Edinburgh",
+            "x": 252,
+            "y": 58
+          },
+          "16": {
+            "id": 16,
+            "name": "Erzurum",
+            "x": 1669,
+            "y": 1010
+          },
+          "17": {
+            "id": 17,
+            "name": "Essen",
+            "x": 679,
+            "y": 343
+          },
+          "18": {
+            "id": 18,
+            "name": "Frankfurt",
+            "x": 653,
+            "y": 466
+          },
+          "19": {
+            "id": 19,
+            "name": "Kharkov",
+            "x": 1640,
+            "y": 540
+          },
+          "20": {
+            "id": 20,
+            "name": "Kobenhavn",
+            "x": 805,
+            "y": 158
+          },
+          "21": {
+            "id": 21,
+            "name": "Kyiv",
+            "x": 1405,
+            "y": 447
+          },
+          "22": {
+            "id": 22,
+            "name": "Lisboa",
+            "x": 32,
+            "y": 1007
+          },
+          "23": {
+            "id": 23,
+            "name": "London",
+            "x": 368,
+            "y": 321
+          },
+          "24": {
+            "id": 24,
+            "name": "Madrid",
+            "x": 151,
+            "y": 968
+          },
+          "25": {
+            "id": 25,
+            "name": "Marseille",
+            "x": 590,
+            "y": 817
+          },
+          "26": {
+            "id": 26,
+            "name": "Moskva",
+            "x": 1665,
+            "y": 275
+          },
+          "27": {
+            "id": 27,
+            "name": "München",
+            "x": 754,
+            "y": 543
+          },
+          "28": {
+            "id": 28,
+            "name": "Palermo",
+            "x": 863,
+            "y": 1098
+          },
+          "29": {
+            "id": 29,
+            "name": "Pamplona",
+            "x": 324,
+            "y": 825
+          },
+          "30": {
+            "id": 30,
+            "name": "Paris",
+            "x": 435,
+            "y": 557
+          },
+          "31": {
+            "id": 31,
+            "name": "Petrograd",
+            "x": 1495,
+            "y": 64
+          },
+          "32": {
+            "id": 32,
+            "name": "Riga",
+            "x": 1198,
+            "y": 73
+          },
+          "33": {
+            "id": 33,
+            "name": "Roma",
+            "x": 797,
+            "y": 868
+          },
+          "34": {
+            "id": 34,
+            "name": "Rostov",
+            "x": 1711,
+            "y": 632
+          },
+          "35": {
+            "id": 35,
+            "name": "Sarajevo",
+            "x": 1080,
+            "y": 834
+          },
+          "36": {
+            "id": 36,
+            "name": "Sevastopol",
+            "x": 1546,
+            "y": 764
+          },
+          "37": {
+            "id": 37,
+            "name": "Smolensk",
+            "x": 1516,
+            "y": 318
+          },
+          "38": {
+            "id": 38,
+            "name": "Smyrna",
+            "x": 1315,
+            "y": 1094
+          },
+          "39": {
+            "id": 39,
+            "name": "Sochi",
+            "x": 1702,
+            "y": 790
+          },
+          "40": {
+            "id": 40,
+            "name": "Sofia",
+            "x": 1197,
+            "y": 850
+          },
+          "41": {
+            "id": 41,
+            "name": "Stockholm",
+            "x": 987,
+            "y": 22
+          },
+          "42": {
+            "id": 42,
+            "name": "Venezia",
+            "x": 784,
+            "y": 711
+          },
+          "43": {
+            "id": 43,
+            "name": "Warszawa",
+            "x": 1140,
+            "y": 354
+          },
+          "44": {
+            "id": 44,
+            "name": "Wien",
+            "x": 954,
+            "y": 572
+          },
+          "45": {
+            "id": 45,
+            "name": "Wilno",
+            "x": 1336,
+            "y": 310
+          },
+          "46": {
+            "id": 46,
+            "name": "Zagrab",
+            "x": 932,
+            "y": 733
+          },
+          "47": {
+            "id": 47,
+            "name": "Zürich",
+            "x": 638,
+            "y": 654
+          }
+        },
+        "routes": {
+          "1": {
+            "id": 1,
+            "number": 2,
+            "from": 8,
+            "to": 30,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 465,
+                "y": 517,
+                "angle": 118,
+                "top": false
+              },
+              {
+                "x": 495,
+                "y": 460,
+                "angle": 117,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "2": {
+            "id": 2,
+            "number": 3,
+            "from": 5,
+            "to": 18,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 703,
+                "y": 463,
+                "angle": 155,
+                "top": false
+              },
+              {
+                "x": 761,
+                "y": 436,
+                "angle": 155,
+                "top": false
+              },
+              {
+                "x": 820,
+                "y": 408,
+                "angle": 155,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "3": {
+            "id": 3,
+            "number": 1,
+            "from": 10,
+            "to": 44,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 998,
+                "y": 592,
+                "angle": 31,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "4": {
+            "id": 4,
+            "number": 3,
+            "from": 43,
+            "to": 45,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 1173,
+                "y": 318,
+                "angle": 116,
+                "top": false
+              },
+              {
+                "x": 1225,
+                "y": 279,
+                "angle": 168,
+                "top": false
+              },
+              {
+                "x": 1289,
+                "y": 291,
+                "angle": 32,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "5": {
+            "id": 5,
+            "number": 3,
+            "from": 21,
+            "to": 37,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 1454,
+                "y": 451,
+                "angle": 4,
+                "top": false
+              },
+              {
+                "x": 1515,
+                "y": 427,
+                "angle": 134,
+                "top": false
+              },
+              {
+                "x": 1529,
+                "y": 364,
+                "angle": 73,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "6": {
+            "id": 6,
+            "number": 3,
+            "from": 35,
+            "to": 46,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 937,
+                "y": 779,
+                "angle": 83,
+                "top": false
+              },
+              {
+                "x": 971,
+                "y": 836,
+                "angle": 36,
+                "top": false
+              },
+              {
+                "x": 1035,
+                "y": 846,
+                "angle": 162,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "7": {
+            "id": 7,
+            "number": 4,
+            "from": 25,
+            "to": 29,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 529,
+                "y": 789,
+                "angle": 27,
+                "top": false
+              },
+              {
+                "x": 464,
+                "y": 773,
+                "angle": 2,
+                "top": false
+              },
+              {
+                "x": 411,
+                "y": 809,
+                "angle": 111,
+                "top": false
+              },
+              {
+                "x": 377,
+                "y": 843,
+                "angle": 20,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "8": {
+            "id": 8,
+            "number": 3,
+            "from": 16,
+            "to": 39,
+            "color": 7,
+            "spaces": [
+              {
+                "x": 1677,
+                "y": 964,
+                "angle": 98,
+                "top": false
+              },
+              {
+                "x": 1686,
+                "y": 901,
+                "angle": 99,
+                "top": false
+              },
+              {
+                "x": 1695,
+                "y": 836,
+                "angle": 98,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "9": {
+            "id": 9,
+            "number": 2,
+            "from": 11,
+            "to": 22,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 52,
+                "y": 1051,
+                "angle": 65,
+                "top": false
+              },
+              {
+                "x": 104,
+                "y": 1091,
+                "angle": 12,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "10": {
+            "id": 10,
+            "number": 4,
+            "from": 29,
+            "to": 30,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 331,
+                "y": 780,
+                "angle": 125,
+                "top": false
+              },
+              {
+                "x": 363,
+                "y": 724,
+                "angle": 113,
+                "top": false
+              },
+              {
+                "x": 385,
+                "y": 661,
+                "angle": 107,
+                "top": false
+              },
+              {
+                "x": 398,
+                "y": 597,
+                "angle": 97,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "11": {
+            "id": 11,
+            "number": 2,
+            "from": 8,
+            "to": 18,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 542,
+                "y": 414,
+                "angle": 165,
+                "top": false
+              },
+              {
+                "x": 606,
+                "y": 431,
+                "angle": 45,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "12": {
+            "id": 12,
+            "number": 2,
+            "from": 5,
+            "to": 17,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 745,
+                "y": 339,
+                "angle": 7,
+                "top": false
+              },
+              {
+                "x": 809,
+                "y": 347,
+                "angle": 7,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "13": {
+            "id": 13,
+            "number": 4,
+            "from": 43,
+            "to": 44,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 991,
+                "y": 544,
+                "angle": 147,
+                "top": false
+              },
+              {
+                "x": 1042,
+                "y": 506,
+                "angle": 138,
+                "top": false
+              },
+              {
+                "x": 1087,
+                "y": 457,
+                "angle": 126,
+                "top": false
+              },
+              {
+                "x": 1123,
+                "y": 401,
+                "angle": 120,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "14": {
+            "id": 14,
+            "number": 4,
+            "from": 31,
+            "to": 45,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 1361,
+                "y": 267,
+                "angle": 126,
+                "top": false
+              },
+              {
+                "x": 1399,
+                "y": 214,
+                "angle": 126,
+                "top": false
+              },
+              {
+                "x": 1436,
+                "y": 162,
+                "angle": 126,
+                "top": false
+              },
+              {
+                "x": 1474,
+                "y": 110,
+                "angle": 126,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "15": {
+            "id": 15,
+            "number": 3,
+            "from": 12,
+            "to": 40,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 1238,
+                "y": 874,
+                "angle": 29,
+                "top": false
+              },
+              {
+                "x": 1294,
+                "y": 905,
+                "angle": 29,
+                "top": false
+              },
+              {
+                "x": 1351,
+                "y": 936,
+                "angle": 29,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "16": {
+            "id": 16,
+            "number": 2,
+            "from": 27,
+            "to": 42,
+            "color": 3,
+            "spaces": [
+              {
+                "x": 760,
+                "y": 601,
+                "angle": 79,
+                "top": false
+              },
+              {
+                "x": 773,
+                "y": 665,
+                "angle": 79,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "17": {
+            "id": 17,
+            "number": 2,
+            "from": 8,
+            "to": 14,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 398,
+                "y": 460,
+                "angle": 145,
+                "top": false
+              },
+              {
+                "x": 451,
+                "y": 422,
+                "angle": 144,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "18": {
+            "id": 18,
+            "number": 2,
+            "from": 17,
+            "to": 18,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 684,
+                "y": 422,
+                "angle": 155,
+                "top": false
+              },
+              {
+                "x": 715,
+                "y": 384,
+                "angle": 63,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "19": {
+            "id": 19,
+            "number": 3,
+            "from": 5,
+            "to": 44,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 868,
+                "y": 419,
+                "angle": 76,
+                "top": false
+              },
+              {
+                "x": 893,
+                "y": 479,
+                "angle": 63,
+                "top": false
+              },
+              {
+                "x": 928,
+                "y": 533,
+                "angle": 52,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "20": {
+            "id": 20,
+            "number": 4,
+            "from": 29,
+            "to": 30,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 421,
+                "y": 605,
+                "angle": 97,
+                "top": false
+              },
+              {
+                "x": 408,
+                "y": 669,
+                "angle": 106,
+                "top": false
+              },
+              {
+                "x": 385,
+                "y": 730,
+                "angle": 114,
+                "top": false
+              },
+              {
+                "x": 354,
+                "y": 788,
+                "angle": 126,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "21": {
+            "id": 21,
+            "number": 4,
+            "from": 3,
+            "to": 35,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 1115,
+                "y": 1033,
+                "angle": 3,
+                "top": false
+              },
+              {
+                "x": 1072,
+                "y": 1009,
+                "angle": 93,
+                "top": false
+              },
+              {
+                "x": 1075,
+                "y": 945,
+                "angle": 94,
+                "top": false
+              },
+              {
+                "x": 1079,
+                "y": 880,
+                "angle": 93,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "22": {
+            "id": 22,
+            "number": 4,
+            "from": 32,
+            "to": 45,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 1303,
+                "y": 271,
+                "angle": 32,
+                "top": false
+              },
+              {
+                "x": 1248,
+                "y": 237,
+                "angle": 33,
+                "top": false
+              },
+              {
+                "x": 1202,
+                "y": 186,
+                "angle": 68,
+                "top": false
+              },
+              {
+                "x": 1197,
+                "y": 121,
+                "angle": 101,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "23": {
+            "id": 23,
+            "number": 2,
+            "from": 19,
+            "to": 34,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 1692,
+                "y": 542,
+                "angle": 179,
+                "top": false
+              },
+              {
+                "x": 1712,
+                "y": 586,
+                "angle": 90,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "24": {
+            "id": 24,
+            "number": 2,
+            "from": 42,
+            "to": 47,
+            "color": 8,
+            "spaces": [
+              {
+                "x": 738,
+                "y": 705,
+                "angle": 29,
+                "top": false
+              },
+              {
+                "x": 681,
+                "y": 675,
+                "angle": 29,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "25": {
+            "id": 25,
+            "number": 2,
+            "from": 6,
+            "to": 14,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 231,
+                "y": 495,
+                "angle": 149,
+                "top": false
+              },
+              {
+                "x": 295,
+                "y": 475,
+                "angle": 178,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "26": {
+            "id": 26,
+            "number": 4,
+            "from": 15,
+            "to": 23,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 358,
+                "y": 274,
+                "angle": 67,
+                "top": false
+              },
+              {
+                "x": 333,
+                "y": 216,
+                "angle": 67,
+                "top": false
+              },
+              {
+                "x": 308,
+                "y": 158,
+                "angle": 67,
+                "top": false
+              },
+              {
+                "x": 283,
+                "y": 99,
+                "angle": 67,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "27": {
+            "id": 27,
+            "number": 3,
+            "from": 11,
+            "to": 24,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 190,
+                "y": 999,
+                "angle": 42,
+                "top": false
+              },
+              {
+                "x": 227,
+                "y": 1054,
+                "angle": 69,
+                "top": false
+              },
+              {
+                "x": 193,
+                "y": 1088,
+                "angle": 160,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "28": {
+            "id": 28,
+            "number": 3,
+            "from": 18,
+            "to": 30,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 507,
+                "y": 566,
+                "angle": 163,
+                "top": true
+              },
+              {
+                "x": 572,
+                "y": 540,
+                "angle": 150,
+                "top": false
+              },
+              {
+                "x": 621,
+                "y": 505,
+                "angle": 144,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "29": {
+            "id": 29,
+            "number": 3,
+            "from": 27,
+            "to": 44,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 788,
+                "y": 580,
+                "angle": 53,
+                "top": false
+              },
+              {
+                "x": 847,
+                "y": 610,
+                "angle": 4,
+                "top": false
+              },
+              {
+                "x": 910,
+                "y": 589,
+                "angle": 140,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "30": {
+            "id": 30,
+            "number": 2,
+            "from": 10,
+            "to": 46,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 971,
+                "y": 705,
+                "angle": 138,
+                "top": false
+              },
+              {
+                "x": 1012,
+                "y": 655,
+                "angle": 121,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "31": {
+            "id": 31,
+            "number": 2,
+            "from": 26,
+            "to": 37,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 1564,
+                "y": 321,
+                "angle": 6,
+                "top": false
+              },
+              {
+                "x": 1628,
+                "y": 303,
+                "angle": 142,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "32": {
+            "id": 32,
+            "number": 3,
+            "from": 2,
+            "to": 38,
+            "color": 5,
+            "spaces": [
+              {
+                "x": 1363,
+                "y": 1100,
+                "angle": 3,
+                "top": false
+              },
+              {
+                "x": 1427,
+                "y": 1099,
+                "angle": 174,
+                "top": false
+              },
+              {
+                "x": 1491,
+                "y": 1079,
+                "angle": 152,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "33": {
+            "id": 33,
+            "number": 3,
+            "from": 22,
+            "to": 24,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 30,
+                "y": 961,
+                "angle": 90,
+                "top": false
+              },
+              {
+                "x": 49,
+                "y": 918,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 114,
+                "y": 939,
+                "angle": 35,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "34": {
+            "id": 34,
+            "number": 4,
+            "from": 6,
+            "to": 29,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 312,
+                "y": 731,
+                "angle": 90,
+                "top": false
+              },
+              {
+                "x": 308,
+                "y": 667,
+                "angle": 83,
+                "top": false
+              },
+              {
+                "x": 285,
+                "y": 604,
+                "angle": 56,
+                "top": false
+              },
+              {
+                "x": 236,
+                "y": 563,
+                "angle": 21,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "35": {
+            "id": 35,
+            "number": 1,
+            "from": 14,
+            "to": 30,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 387,
+                "y": 511,
+                "angle": 46,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "36": {
+            "id": 36,
+            "number": 2,
+            "from": 18,
+            "to": 27,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 669,
+                "y": 510,
+                "angle": 74,
+                "top": false
+              },
+              {
+                "x": 701,
+                "y": 548,
+                "angle": 163,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "37": {
+            "id": 37,
+            "number": 4,
+            "from": 5,
+            "to": 43,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 897,
+                "y": 349,
+                "angle": 161,
+                "top": false
+              },
+              {
+                "x": 962,
+                "y": 334,
+                "angle": 173,
+                "top": false
+              },
+              {
+                "x": 1027,
+                "y": 330,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1091,
+                "y": 334,
+                "angle": 9,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "38": {
+            "id": 38,
+            "number": 3,
+            "from": 10,
+            "to": 35,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 1052,
+                "y": 662,
+                "angle": 82,
+                "top": false
+              },
+              {
+                "x": 1060,
+                "y": 725,
+                "angle": 81,
+                "top": false
+              },
+              {
+                "x": 1069,
+                "y": 789,
+                "angle": 81,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "39": {
+            "id": 39,
+            "number": 3,
+            "from": 3,
+            "to": 40,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 1164,
+                "y": 881,
+                "angle": 133,
+                "top": false
+              },
+              {
+                "x": 1138,
+                "y": 942,
+                "angle": 97,
+                "top": false
+              },
+              {
+                "x": 1150,
+                "y": 1007,
+                "angle": 63,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "40": {
+            "id": 40,
+            "number": 2,
+            "from": 25,
+            "to": 47,
+            "color": 1,
+            "spaces": [
+              {
+                "x": 631,
+                "y": 700,
+                "angle": 104,
+                "top": false
+              },
+              {
+                "x": 615,
+                "y": 762,
+                "angle": 104,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "41": {
+            "id": 41,
+            "number": 2,
+            "from": 4,
+            "to": 24,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 228,
+                "y": 979,
+                "angle": 2,
+                "top": false
+              },
+              {
+                "x": 293,
+                "y": 981,
+                "angle": 3,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "42": {
+            "id": 42,
+            "number": 2,
+            "from": 8,
+            "to": 30,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 445,
+                "y": 506,
+                "angle": 117,
+                "top": false
+              },
+              {
+                "x": 474,
+                "y": 450,
+                "angle": 118,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "43": {
+            "id": 43,
+            "number": 3,
+            "from": 1,
+            "to": 17,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 543,
+                "y": 282,
+                "angle": 104,
+                "top": false
+              },
+              {
+                "x": 590,
+                "y": 272,
+                "angle": 13,
+                "top": false
+              },
+              {
+                "x": 646,
+                "y": 308,
+                "angle": 51,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "44": {
+            "id": 44,
+            "number": 3,
+            "from": 20,
+            "to": 41,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 831,
+                "y": 117,
+                "angle": 134,
+                "top": false
+              },
+              {
+                "x": 878,
+                "y": 72,
+                "angle": 139,
+                "top": false
+              },
+              {
+                "x": 931,
+                "y": 35,
+                "angle": 152,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "45": {
+            "id": 45,
+            "number": 3,
+            "from": 37,
+            "to": 45,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 1379,
+                "y": 280,
+                "angle": 126,
+                "top": true
+              },
+              {
+                "x": 1422,
+                "y": 257,
+                "angle": 36,
+                "top": false
+              },
+              {
+                "x": 1474,
+                "y": 295,
+                "angle": 36,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "46": {
+            "id": 46,
+            "number": 4,
+            "from": 5,
+            "to": 43,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 900,
+                "y": 374,
+                "angle": 161,
+                "top": false
+              },
+              {
+                "x": 964,
+                "y": 360,
+                "angle": 172,
+                "top": false
+              },
+              {
+                "x": 1028,
+                "y": 355,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1093,
+                "y": 360,
+                "angle": 9,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "47": {
+            "id": 47,
+            "number": 3,
+            "from": 9,
+            "to": 12,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 1373,
+                "y": 904,
+                "angle": 68,
+                "top": false
+              },
+              {
+                "x": 1348,
+                "y": 845,
+                "angle": 67,
+                "top": false
+              },
+              {
+                "x": 1322,
+                "y": 785,
+                "angle": 67,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "48": {
+            "id": 48,
+            "number": 2,
+            "from": 27,
+            "to": 47,
+            "color": 4,
+            "spaces": [
+              {
+                "x": 673,
+                "y": 621,
+                "angle": 138,
+                "top": false
+              },
+              {
+                "x": 721,
+                "y": 577,
+                "angle": 139,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "49": {
+            "id": 49,
+            "number": 3,
+            "from": 6,
+            "to": 30,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 241,
+                "y": 535,
+                "angle": 6,
+                "top": false
+              },
+              {
+                "x": 305,
+                "y": 542,
+                "angle": 6,
+                "top": false
+              },
+              {
+                "x": 370,
+                "y": 550,
+                "angle": 7,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "50": {
+            "id": 50,
+            "number": 4,
+            "from": 15,
+            "to": 23,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 338,
+                "y": 284,
+                "angle": 67,
+                "top": true
+              },
+              {
+                "x": 313,
+                "y": 225,
+                "angle": 67,
+                "top": true
+              },
+              {
+                "x": 288,
+                "y": 167,
+                "angle": 67,
+                "top": true
+              },
+              {
+                "x": 263,
+                "y": 108,
+                "angle": 67,
+                "top": true
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "51": {
+            "id": 51,
+            "number": 3,
+            "from": 24,
+            "to": 29,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 175,
+                "y": 926,
+                "angle": 129,
+                "top": false
+              },
+              {
+                "x": 217,
+                "y": 879,
+                "angle": 135,
+                "top": false
+              },
+              {
+                "x": 269,
+                "y": 837,
+                "angle": 147,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "52": {
+            "id": 52,
+            "number": 2,
+            "from": 33,
+            "to": 42,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 803,
+                "y": 823,
+                "angle": 79,
+                "top": false
+              },
+              {
+                "x": 791,
+                "y": 759,
+                "angle": 79,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "53": {
+            "id": 53,
+            "number": 3,
+            "from": 2,
+            "to": 16,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 1573,
+                "y": 1073,
+                "angle": 31,
+                "top": false
+              },
+              {
+                "x": 1637,
+                "y": 1084,
+                "angle": 171,
+                "top": true
+              },
+              {
+                "x": 1677,
+                "y": 1057,
+                "angle": 80,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "54": {
+            "id": 54,
+            "number": 3,
+            "from": 13,
+            "to": 32,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 1068,
+                "y": 186,
+                "angle": 108,
+                "top": false
+              },
+              {
+                "x": 1099,
+                "y": 128,
+                "angle": 127,
+                "top": false
+              },
+              {
+                "x": 1152,
+                "y": 90,
+                "angle": 160,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "55": {
+            "id": 55,
+            "number": 1,
+            "from": 1,
+            "to": 8,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 517,
+                "y": 367,
+                "angle": 114,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "56": {
+            "id": 56,
+            "number": 3,
+            "from": 5,
+            "to": 18,
+            "color": 6,
+            "spaces": [
+              {
+                "x": 694,
+                "y": 443,
+                "angle": 154,
+                "top": false
+              },
+              {
+                "x": 753,
+                "y": 416,
+                "angle": 153,
+                "top": false
+              },
+              {
+                "x": 811,
+                "y": 388,
+                "angle": 154,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "57": {
+            "id": 57,
+            "number": 2,
+            "from": 1,
+            "to": 18,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 576,
+                "y": 368,
+                "angle": 45,
+                "top": false
+              },
+              {
+                "x": 621,
+                "y": 413,
+                "angle": 45,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "58": {
+            "id": 58,
+            "number": 3,
+            "from": 18,
+            "to": 30,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 608,
+                "y": 483,
+                "angle": 144,
+                "top": true
+              },
+              {
+                "x": 560,
+                "y": 519,
+                "angle": 150,
+                "top": false
+              },
+              {
+                "x": 495,
+                "y": 545,
+                "angle": 162,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "59": {
+            "id": 59,
+            "number": 2,
+            "from": 7,
+            "to": 33,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 854,
+                "y": 853,
+                "angle": 173,
+                "top": false
+              },
+              {
+                "x": 914,
+                "y": 877,
+                "angle": 50,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "60": {
+            "id": 60,
+            "number": 4,
+            "from": 26,
+            "to": 31,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 1541,
+                "y": 81,
+                "angle": 19,
+                "top": false
+              },
+              {
+                "x": 1599,
+                "y": 113,
+                "angle": 40,
+                "top": false
+              },
+              {
+                "x": 1640,
+                "y": 165,
+                "angle": 63,
+                "top": false
+              },
+              {
+                "x": 1658,
+                "y": 228,
+                "angle": 85,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "61": {
+            "id": 61,
+            "number": 4,
+            "from": 9,
+            "to": 36,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 1517,
+                "y": 722,
+                "angle": 51,
+                "top": false
+              },
+              {
+                "x": 1465,
+                "y": 681,
+                "angle": 26,
+                "top": false
+              },
+              {
+                "x": 1398,
+                "y": 675,
+                "angle": 166,
+                "top": false
+              },
+              {
+                "x": 1340,
+                "y": 707,
+                "angle": 137,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "62": {
+            "id": 62,
+            "number": 1,
+            "from": 10,
+            "to": 44,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 985,
+                "y": 611,
+                "angle": 31,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "63": {
+            "id": 63,
+            "number": 3,
+            "from": 20,
+            "to": 41,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 846,
+                "y": 134,
+                "angle": 134,
+                "top": false
+              },
+              {
+                "x": 892,
+                "y": 89,
+                "angle": 139,
+                "top": false
+              },
+              {
+                "x": 946,
+                "y": 53,
+                "angle": 152,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "64": {
+            "id": 64,
+            "number": 3,
+            "from": 24,
+            "to": 29,
+            "color": 2,
+            "spaces": [
+              {
+                "x": 285,
+                "y": 853,
+                "angle": 146,
+                "top": false
+              },
+              {
+                "x": 234,
+                "y": 894,
+                "angle": 135,
+                "top": false
+              },
+              {
+                "x": 192,
+                "y": 942,
+                "angle": 128,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "65": {
+            "id": 65,
+            "number": 2,
+            "from": 14,
+            "to": 23,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 345,
+                "y": 366,
+                "angle": 96,
+                "top": false
+              },
+              {
+                "x": 339,
+                "y": 430,
+                "angle": 94,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "66": {
+            "id": 66,
+            "number": 2,
+            "from": 14,
+            "to": 23,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 368,
+                "y": 368,
+                "angle": 96,
+                "top": false
+              },
+              {
+                "x": 361,
+                "y": 432,
+                "angle": 95,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "67": {
+            "id": 67,
+            "number": 2,
+            "from": 1,
+            "to": 23,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 416,
+                "y": 320,
+                "angle": 181,
+                "top": false
+              },
+              {
+                "x": 482,
+                "y": 324,
+                "angle": 182,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 2,
+            "canPayWithAnySetOfCards": null
+          },
+          "68": {
+            "id": 68,
+            "number": 3,
+            "from": 17,
+            "to": 20,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 695,
+                "y": 293,
+                "angle": 125,
+                "top": false
+              },
+              {
+                "x": 730,
+                "y": 238,
+                "angle": 125,
+                "top": false
+              },
+              {
+                "x": 766,
+                "y": 185,
+                "angle": 124,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "69": {
+            "id": 69,
+            "number": 3,
+            "from": 17,
+            "to": 20,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 713,
+                "y": 306,
+                "angle": 124,
+                "top": false
+              },
+              {
+                "x": 748,
+                "y": 251,
+                "angle": 124,
+                "top": false
+              },
+              {
+                "x": 785,
+                "y": 197,
+                "angle": 124,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "70": {
+            "id": 70,
+            "number": 4,
+            "from": 5,
+            "to": 13,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 863,
+                "y": 313,
+                "angle": 99,
+                "top": false
+              },
+              {
+                "x": 889,
+                "y": 252,
+                "angle": 126,
+                "top": false
+              },
+              {
+                "x": 946,
+                "y": 216,
+                "angle": 168,
+                "top": false
+              },
+              {
+                "x": 1013,
+                "y": 216,
+                "angle": 13,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "71": {
+            "id": 71,
+            "number": 2,
+            "from": 13,
+            "to": 43,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1095,
+                "y": 252,
+                "angle": 32,
+                "top": false
+              },
+              {
+                "x": 1131,
+                "y": 306,
+                "angle": 76,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "72": {
+            "id": 72,
+            "number": 4,
+            "from": 31,
+            "to": 32,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1247,
+                "y": 74,
+                "angle": 0,
+                "top": false
+              },
+              {
+                "x": 1315,
+                "y": 75,
+                "angle": 179,
+                "top": false
+              },
+              {
+                "x": 1379,
+                "y": 74,
+                "angle": 179,
+                "top": false
+              },
+              {
+                "x": 1441,
+                "y": 74,
+                "angle": 0,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "73": {
+            "id": 73,
+            "number": 2,
+            "from": 21,
+            "to": 45,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1378,
+                "y": 339,
+                "angle": 37,
+                "top": false
+              },
+              {
+                "x": 1406,
+                "y": 397,
+                "angle": 91,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "74": {
+            "id": 74,
+            "number": 4,
+            "from": 21,
+            "to": 43,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1172,
+                "y": 386,
+                "angle": 47,
+                "top": false
+              },
+              {
+                "x": 1227,
+                "y": 423,
+                "angle": 23,
+                "top": false
+              },
+              {
+                "x": 1290,
+                "y": 432,
+                "angle": 176,
+                "top": false
+              },
+              {
+                "x": 1356,
+                "y": 431,
+                "angle": 5,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "75": {
+            "id": 75,
+            "number": 4,
+            "from": 19,
+            "to": 21,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1421,
+                "y": 492,
+                "angle": 68,
+                "top": false
+              },
+              {
+                "x": 1464,
+                "y": 542,
+                "angle": 31,
+                "top": false
+              },
+              {
+                "x": 1529,
+                "y": 561,
+                "angle": 182,
+                "top": false
+              },
+              {
+                "x": 1593,
+                "y": 553,
+                "angle": 163,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "76": {
+            "id": 76,
+            "number": 4,
+            "from": 19,
+            "to": 26,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1672,
+                "y": 503,
+                "angle": 133,
+                "top": false
+              },
+              {
+                "x": 1703,
+                "y": 446,
+                "angle": 107,
+                "top": false
+              },
+              {
+                "x": 1708,
+                "y": 379,
+                "angle": 82,
+                "top": false
+              },
+              {
+                "x": 1687,
+                "y": 316,
+                "angle": 64,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "77": {
+            "id": 77,
+            "number": 4,
+            "from": 34,
+            "to": 36,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1664,
+                "y": 623,
+                "angle": 9,
+                "top": false
+              },
+              {
+                "x": 1600,
+                "y": 615,
+                "angle": 9,
+                "top": false
+              },
+              {
+                "x": 1574,
+                "y": 655,
+                "angle": 99,
+                "top": false
+              },
+              {
+                "x": 1563,
+                "y": 719,
+                "angle": 99,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "78": {
+            "id": 78,
+            "number": 2,
+            "from": 34,
+            "to": 39,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1708,
+                "y": 678,
+                "angle": 94,
+                "top": false
+              },
+              {
+                "x": 1705,
+                "y": 742,
+                "angle": 93,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "79": {
+            "id": 79,
+            "number": 2,
+            "from": 36,
+            "to": 39,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1655,
+                "y": 782,
+                "angle": 9,
+                "top": false
+              },
+              {
+                "x": 1592,
+                "y": 772,
+                "angle": 9,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "80": {
+            "id": 80,
+            "number": 4,
+            "from": 16,
+            "to": 36,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1553,
+                "y": 811,
+                "angle": 90,
+                "top": false
+              },
+              {
+                "x": 1557,
+                "y": 876,
+                "angle": 81,
+                "top": false
+              },
+              {
+                "x": 1580,
+                "y": 936,
+                "angle": 55,
+                "top": false
+              },
+              {
+                "x": 1626,
+                "y": 982,
+                "angle": 35,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 2,
+            "canPayWithAnySetOfCards": null
+          },
+          "81": {
+            "id": 81,
+            "number": 4,
+            "from": 12,
+            "to": 36,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1528,
+                "y": 810,
+                "angle": 90,
+                "top": false
+              },
+              {
+                "x": 1506,
+                "y": 873,
+                "angle": 129,
+                "top": false
+              },
+              {
+                "x": 1463,
+                "y": 897,
+                "angle": 217,
+                "top": false
+              },
+              {
+                "x": 1419,
+                "y": 921,
+                "angle": 127,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 2,
+            "canPayWithAnySetOfCards": null
+          },
+          "82": {
+            "id": 82,
+            "number": 4,
+            "from": 9,
+            "to": 21,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1369,
+                "y": 504,
+                "angle": 108,
+                "top": false
+              },
+              {
+                "x": 1348,
+                "y": 567,
+                "angle": 108,
+                "top": false
+              },
+              {
+                "x": 1328,
+                "y": 627,
+                "angle": 108,
+                "top": false
+              },
+              {
+                "x": 1309,
+                "y": 688,
+                "angle": 109,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "83": {
+            "id": 83,
+            "number": 6,
+            "from": 28,
+            "to": 38,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1267,
+                "y": 1097,
+                "angle": 0,
+                "top": false
+              },
+              {
+                "x": 1202,
+                "y": 1097,
+                "angle": 1,
+                "top": false
+              },
+              {
+                "x": 1136,
+                "y": 1095,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1073,
+                "y": 1095,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1007,
+                "y": 1095,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 942,
+                "y": 1094,
+                "angle": 180,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 2,
+            "canPayWithAnySetOfCards": null
+          },
+          "84": {
+            "id": 84,
+            "number": 2,
+            "from": 3,
+            "to": 38,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1275,
+                "y": 1061,
+                "angle": 25,
+                "top": false
+              },
+              {
+                "x": 1210,
+                "y": 1049,
+                "angle": 180,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "85": {
+            "id": 85,
+            "number": 4,
+            "from": 3,
+            "to": 7,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1121,
+                "y": 1062,
+                "angle": 173,
+                "top": false
+              },
+              {
+                "x": 1054,
+                "y": 1056,
+                "angle": 21,
+                "top": false
+              },
+              {
+                "x": 1007,
+                "y": 1011,
+                "angle": 67,
+                "top": false
+              },
+              {
+                "x": 981,
+                "y": 951,
+                "angle": 67,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "86": {
+            "id": 86,
+            "number": 3,
+            "from": 7,
+            "to": 28,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 959,
+                "y": 959,
+                "angle": 67,
+                "top": true
+              },
+              {
+                "x": 946,
+                "y": 1021,
+                "angle": 135,
+                "top": false
+              },
+              {
+                "x": 903,
+                "y": 1072,
+                "angle": 130,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "87": {
+            "id": 87,
+            "number": 4,
+            "from": 28,
+            "to": 33,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 885,
+                "y": 1058,
+                "angle": 128,
+                "top": false
+              },
+              {
+                "x": 906,
+                "y": 996,
+                "angle": 91,
+                "top": false
+              },
+              {
+                "x": 886,
+                "y": 933,
+                "angle": 53,
+                "top": false
+              },
+              {
+                "x": 838,
+                "y": 890,
+                "angle": 29,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 1,
+            "canPayWithAnySetOfCards": null
+          },
+          "88": {
+            "id": 88,
+            "number": 2,
+            "from": 42,
+            "to": 46,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 827,
+                "y": 696,
+                "angle": 165,
+                "top": false
+              },
+              {
+                "x": 892,
+                "y": 706,
+                "angle": 214,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "89": {
+            "id": 89,
+            "number": 2,
+            "from": 44,
+            "to": 46,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 935,
+                "y": 682,
+                "angle": 95,
+                "top": false
+              },
+              {
+                "x": 940,
+                "y": 617,
+                "angle": 94,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "90": {
+            "id": 90,
+            "number": 4,
+            "from": 25,
+            "to": 30,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 567,
+                "y": 774,
+                "angle": 55,
+                "top": false
+              },
+              {
+                "x": 518,
+                "y": 730,
+                "angle": 30,
+                "top": false
+              },
+              {
+                "x": 467,
+                "y": 686,
+                "angle": 55,
+                "top": false
+              },
+              {
+                "x": 446,
+                "y": 623,
+                "angle": 87,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "91": {
+            "id": 91,
+            "number": 4,
+            "from": 4,
+            "to": 25,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 537,
+                "y": 837,
+                "angle": 160,
+                "top": false
+              },
+              {
+                "x": 478,
+                "y": 864,
+                "angle": 149,
+                "top": false
+              },
+              {
+                "x": 426,
+                "y": 903,
+                "angle": 139,
+                "top": false
+              },
+              {
+                "x": 381,
+                "y": 949,
+                "angle": 132,
+                "top": false
+              }
+            ],
+            "tunnel": false,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "92": {
+            "id": 92,
+            "number": 3,
+            "from": 30,
+            "to": 47,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 481,
+                "y": 614,
+                "angle": 59,
+                "top": false
+              },
+              {
+                "x": 529,
+                "y": 652,
+                "angle": 27,
+                "top": false
+              },
+              {
+                "x": 593,
+                "y": 665,
+                "angle": 0,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "93": {
+            "id": 93,
+            "number": 4,
+            "from": 25,
+            "to": 33,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 635,
+                "y": 797,
+                "angle": 144,
+                "top": false
+              },
+              {
+                "x": 687,
+                "y": 759,
+                "angle": 144,
+                "top": false
+              },
+              {
+                "x": 730,
+                "y": 781,
+                "angle": 52,
+                "top": false
+              },
+              {
+                "x": 768,
+                "y": 832,
+                "angle": 53,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "94": {
+            "id": 94,
+            "number": 2,
+            "from": 35,
+            "to": 40,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1125,
+                "y": 811,
+                "angle": 153,
+                "top": false
+              },
+              {
+                "x": 1172,
+                "y": 810,
+                "angle": 64,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "95": {
+            "id": 95,
+            "number": 2,
+            "from": 9,
+            "to": 40,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1241,
+                "y": 829,
+                "angle": 165,
+                "top": false
+              },
+              {
+                "x": 1283,
+                "y": 779,
+                "angle": 96,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "96": {
+            "id": 96,
+            "number": 4,
+            "from": 9,
+            "to": 10,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1085,
+                "y": 629,
+                "angle": 29,
+                "top": false
+              },
+              {
+                "x": 1142,
+                "y": 660,
+                "angle": 25,
+                "top": false
+              },
+              {
+                "x": 1199,
+                "y": 690,
+                "angle": 27,
+                "top": false
+              },
+              {
+                "x": 1256,
+                "y": 720,
+                "angle": 27,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "97": {
+            "id": 97,
+            "number": 2,
+            "from": 12,
+            "to": 38,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1334,
+                "y": 1051,
+                "angle": 117,
+                "top": false
+              },
+              {
+                "x": 1364,
+                "y": 994,
+                "angle": 117,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "98": {
+            "id": 98,
+            "number": 2,
+            "from": 2,
+            "to": 12,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1433,
+                "y": 982,
+                "angle": 36,
+                "top": false
+              },
+              {
+                "x": 1490,
+                "y": 1025,
+                "angle": 36,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "99": {
+            "id": 99,
+            "number": 6,
+            "from": 10,
+            "to": 21,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1064,
+                "y": 573,
+                "angle": 133,
+                "top": false
+              },
+              {
+                "x": 1112,
+                "y": 530,
+                "angle": 145,
+                "top": false
+              },
+              {
+                "x": 1170,
+                "y": 496,
+                "angle": 153,
+                "top": false
+              },
+              {
+                "x": 1228,
+                "y": 470,
+                "angle": 160,
+                "top": false
+              },
+              {
+                "x": 1292,
+                "y": 457,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1358,
+                "y": 458,
+                "angle": 4,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "100": {
+            "id": 100,
+            "number": 8,
+            "from": 31,
+            "to": 41,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 1018,
+                "y": 58,
+                "angle": 52,
+                "top": true
+              },
+              {
+                "x": 1065,
+                "y": 48,
+                "angle": 142,
+                "top": false
+              },
+              {
+                "x": 1128,
+                "y": 27,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1193,
+                "y": 27,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1258,
+                "y": 27,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1322,
+                "y": 27,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1386,
+                "y": 27,
+                "angle": 180,
+                "top": false
+              },
+              {
+                "x": 1450,
+                "y": 39,
+                "angle": 22,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          },
+          "101": {
+            "id": 101,
+            "number": 2,
+            "from": 4,
+            "to": 29,
+            "color": 0,
+            "spaces": [
+              {
+                "x": 331,
+                "y": 873,
+                "angle": 84,
+                "top": false
+              },
+              {
+                "x": 338,
+                "y": 938,
+                "angle": 85,
+                "top": false
+              }
+            ],
+            "tunnel": true,
+            "locomotives": 0,
+            "canPayWithAnySetOfCards": null
+          }
+        },
+        "destinations": {
+          "1": {
+            "1": {
+              "from": 1,
+              "to": 29,
+              "points": 7,
+              "id": 1
+            },
+            "2": {
+              "from": 1,
+              "to": 45,
+              "points": 12,
+              "id": 2
+            },
+            "3": {
+              "from": 2,
+              "to": 19,
+              "points": 10,
+              "id": 3
+            },
+            "4": {
+              "from": 3,
+              "to": 2,
+              "points": 5,
+              "id": 4
+            },
+            "5": {
+              "from": 3,
+              "to": 45,
+              "points": 11,
+              "id": 5
+            },
+            "6": {
+              "from": 4,
+              "to": 8,
+              "points": 8,
+              "id": 6
+            },
+            "7": {
+              "from": 4,
+              "to": 27,
+              "points": 8,
+              "id": 7
+            },
+            "8": {
+              "from": 5,
+              "to": 9,
+              "points": 8,
+              "id": 8
+            },
+            "9": {
+              "from": 5,
+              "to": 26,
+              "points": 12,
+              "id": 9
+            },
+            "10": {
+              "from": 5,
+              "to": 33,
+              "points": 9,
+              "id": 10
+            },
+            "11": {
+              "from": 6,
+              "to": 25,
+              "points": 7,
+              "id": 11
+            },
+            "12": {
+              "from": 6,
+              "to": 42,
+              "points": 8,
+              "id": 12
+            },
+            "13": {
+              "from": 8,
+              "to": 13,
+              "points": 9,
+              "id": 13
+            },
+            "14": {
+              "from": 10,
+              "to": 40,
+              "points": 5,
+              "id": 14
+            },
+            "15": {
+              "from": 15,
+              "to": 30,
+              "points": 7,
+              "id": 15
+            },
+            "16": {
+              "from": 17,
+              "to": 21,
+              "points": 10,
+              "id": 16
+            },
+            "17": {
+              "from": 18,
+              "to": 20,
+              "points": 5,
+              "id": 17
+            },
+            "18": {
+              "from": 18,
+              "to": 37,
+              "points": 13,
+              "id": 18
+            },
+            "19": {
+              "from": 21,
+              "to": 31,
+              "points": 6,
+              "id": 19
+            },
+            "20": {
+              "from": 21,
+              "to": 39,
+              "points": 8,
+              "id": 20
+            },
+            "21": {
+              "from": 23,
+              "to": 5,
+              "points": 7,
+              "id": 21
+            },
+            "22": {
+              "from": 23,
+              "to": 44,
+              "points": 10,
+              "id": 22
+            },
+            "23": {
+              "from": 24,
+              "to": 14,
+              "points": 8,
+              "id": 23
+            },
+            "24": {
+              "from": 24,
+              "to": 47,
+              "points": 8,
+              "id": 24
+            },
+            "25": {
+              "from": 25,
+              "to": 17,
+              "points": 8,
+              "id": 25
+            },
+            "26": {
+              "from": 28,
+              "to": 12,
+              "points": 8,
+              "id": 26
+            },
+            "27": {
+              "from": 30,
+              "to": 44,
+              "points": 8,
+              "id": 27
+            },
+            "28": {
+              "from": 30,
+              "to": 46,
+              "points": 7,
+              "id": 28
+            },
+            "29": {
+              "from": 32,
+              "to": 9,
+              "points": 10,
+              "id": 29
+            },
+            "30": {
+              "from": 33,
+              "to": 38,
+              "points": 8,
+              "id": 30
+            },
+            "31": {
+              "from": 34,
+              "to": 16,
+              "points": 5,
+              "id": 31
+            },
+            "32": {
+              "from": 35,
+              "to": 36,
+              "points": 8,
+              "id": 32
+            },
+            "33": {
+              "from": 37,
+              "to": 34,
+              "points": 8,
+              "id": 33
+            },
+            "34": {
+              "from": 40,
+              "to": 38,
+              "points": 5,
+              "id": 34
+            },
+            "35": {
+              "from": 41,
+              "to": 44,
+              "points": 11,
+              "id": 35
+            },
+            "36": {
+              "from": 42,
+              "to": 12,
+              "points": 10,
+              "id": 36
+            },
+            "37": {
+              "from": 43,
+              "to": 37,
+              "points": 6,
+              "id": 37
+            },
+            "38": {
+              "from": 46,
+              "to": 7,
+              "points": 6,
+              "id": 38
+            },
+            "39": {
+              "from": 47,
+              "to": 7,
+              "points": 6,
+              "id": 39
+            },
+            "40": {
+              "from": 47,
+              "to": 10,
+              "points": 6,
+              "id": 40
+            },
+            "101": {
+              "from": 1,
+              "to": 29,
+              "points": 7,
+              "id": 101
+            },
+            "102": {
+              "from": 1,
+              "to": 42,
+              "points": 6,
+              "id": 102
+            },
+            "103": {
+              "from": 1,
+              "to": 45,
+              "points": 12,
+              "id": 103
+            },
+            "104": {
+              "from": 2,
+              "to": 19,
+              "points": 10,
+              "id": 104
+            },
+            "105": {
+              "from": 3,
+              "to": 2,
+              "points": 5,
+              "id": 105
+            },
+            "106": {
+              "from": 3,
+              "to": 45,
+              "points": 11,
+              "id": 106
+            },
+            "107": {
+              "from": 4,
+              "to": 8,
+              "points": 8,
+              "id": 107
+            },
+            "108": {
+              "from": 4,
+              "to": 27,
+              "points": 8,
+              "id": 108
+            },
+            "109": {
+              "from": 5,
+              "to": 2,
+              "points": 13,
+              "id": 109
+            },
+            "110": {
+              "from": 5,
+              "to": 3,
+              "points": 11,
+              "id": 110
+            },
+            "111": {
+              "from": 5,
+              "to": 9,
+              "points": 8,
+              "id": 111
+            },
+            "112": {
+              "from": 5,
+              "to": 26,
+              "points": 12,
+              "id": 112
+            },
+            "113": {
+              "from": 5,
+              "to": 33,
+              "points": 9,
+              "id": 113
+            },
+            "114": {
+              "from": 5,
+              "to": 44,
+              "points": 3,
+              "id": 114
+            },
+            "115": {
+              "from": 6,
+              "to": 25,
+              "points": 7,
+              "id": 115
+            },
+            "116": {
+              "from": 6,
+              "to": 42,
+              "points": 8,
+              "id": 116
+            },
+            "117": {
+              "from": 8,
+              "to": 13,
+              "points": 9,
+              "id": 117
+            },
+            "118": {
+              "from": 8,
+              "to": 41,
+              "points": 10,
+              "id": 118
+            },
+            "119": {
+              "from": 9,
+              "to": 16,
+              "points": 7,
+              "id": 119
+            },
+            "120": {
+              "from": 10,
+              "to": 40,
+              "points": 5,
+              "id": 120
+            },
+            "121": {
+              "from": 11,
+              "to": 18,
+              "points": 13,
+              "id": 121
+            },
+            "122": {
+              "from": 13,
+              "to": 10,
+              "points": 7,
+              "id": 122
+            },
+            "123": {
+              "from": 14,
+              "to": 20,
+              "points": 9,
+              "id": 123
+            },
+            "124": {
+              "from": 14,
+              "to": 25,
+              "points": 5,
+              "id": 124
+            },
+            "125": {
+              "from": 15,
+              "to": 17,
+              "points": 9,
+              "id": 125
+            },
+            "126": {
+              "from": 17,
+              "to": 21,
+              "points": 10,
+              "id": 126
+            },
+            "127": {
+              "from": 18,
+              "to": 20,
+              "points": 5,
+              "id": 127
+            },
+            "128": {
+              "from": 18,
+              "to": 37,
+              "points": 13,
+              "id": 128
+            },
+            "129": {
+              "from": 21,
+              "to": 31,
+              "points": 6,
+              "id": 129
+            },
+            "130": {
+              "from": 21,
+              "to": 39,
+              "points": 8,
+              "id": 130
+            },
+            "131": {
+              "from": 22,
+              "to": 11,
+              "points": 2,
+              "id": 131
+            },
+            "132": {
+              "from": 23,
+              "to": 2,
+              "points": 20,
+              "id": 132
+            },
+            "133": {
+              "from": 23,
+              "to": 3,
+              "points": 16,
+              "id": 133
+            },
+            "134": {
+              "from": 23,
+              "to": 5,
+              "points": 7,
+              "id": 134
+            },
+            "135": {
+              "from": 23,
+              "to": 24,
+              "points": 10,
+              "id": 135
+            },
+            "136": {
+              "from": 23,
+              "to": 26,
+              "points": 19,
+              "id": 136
+            },
+            "137": {
+              "from": 23,
+              "to": 30,
+              "points": 3,
+              "id": 137
+            },
+            "138": {
+              "from": 23,
+              "to": 33,
+              "points": 10,
+              "id": 138
+            },
+            "139": {
+              "from": 23,
+              "to": 44,
+              "points": 10,
+              "id": 139
+            },
+            "140": {
+              "from": 24,
+              "to": 2,
+              "points": 21,
+              "id": 140
+            },
+            "141": {
+              "from": 24,
+              "to": 3,
+              "points": 16,
+              "id": 141
+            },
+            "142": {
+              "from": 24,
+              "to": 5,
+              "points": 13,
+              "id": 142
+            },
+            "143": {
+              "from": 24,
+              "to": 14,
+              "points": 8,
+              "id": 143
+            },
+            "144": {
+              "from": 24,
+              "to": 26,
+              "points": 25,
+              "id": 144
+            },
+            "145": {
+              "from": 24,
+              "to": 33,
+              "points": 10,
+              "id": 145
+            },
+            "146": {
+              "from": 24,
+              "to": 44,
+              "points": 13,
+              "id": 146
+            },
+            "147": {
+              "from": 24,
+              "to": 47,
+              "points": 8,
+              "id": 147
+            },
+            "148": {
+              "from": 25,
+              "to": 17,
+              "points": 8,
+              "id": 148
+            },
+            "149": {
+              "from": 26,
+              "to": 2,
+              "points": 14,
+              "id": 149
+            },
+            "150": {
+              "from": 26,
+              "to": 3,
+              "points": 14,
+              "id": 150
+            },
+            "151": {
+              "from": 27,
+              "to": 31,
+              "points": 14,
+              "id": 151
+            },
+            "152": {
+              "from": 27,
+              "to": 35,
+              "points": 7,
+              "id": 152
+            },
+            "153": {
+              "from": 28,
+              "to": 12,
+              "points": 8,
+              "id": 153
+            },
+            "154": {
+              "from": 29,
+              "to": 28,
+              "points": 12,
+              "id": 154
+            },
+            "155": {
+              "from": 30,
+              "to": 2,
+              "points": 13,
+              "id": 155
+            },
+            "156": {
+              "from": 30,
+              "to": 3,
+              "points": 13,
+              "id": 156
+            },
+            "157": {
+              "from": 30,
+              "to": 5,
+              "points": 7,
+              "id": 157
+            },
+            "158": {
+              "from": 30,
+              "to": 15,
+              "points": 7,
+              "id": 158
+            },
+            "159": {
+              "from": 30,
+              "to": 24,
+              "points": 7,
+              "id": 159
+            },
+            "160": {
+              "from": 30,
+              "to": 26,
+              "points": 18,
+              "id": 160
+            },
+            "161": {
+              "from": 30,
+              "to": 33,
+              "points": 10,
+              "id": 161
+            },
+            "162": {
+              "from": 30,
+              "to": 44,
+              "points": 8,
+              "id": 162
+            },
+            "163": {
+              "from": 30,
+              "to": 46,
+              "points": 7,
+              "id": 163
+            },
+            "164": {
+              "from": 32,
+              "to": 9,
+              "points": 10,
+              "id": 164
+            },
+            "165": {
+              "from": 32,
+              "to": 19,
+              "points": 10,
+              "id": 165
+            },
+            "166": {
+              "from": 33,
+              "to": 2,
+              "points": 11,
+              "id": 166
+            },
+            "167": {
+              "from": 33,
+              "to": 3,
+              "points": 6,
+              "id": 167
+            },
+            "168": {
+              "from": 33,
+              "to": 26,
+              "points": 17,
+              "id": 168
+            },
+            "169": {
+              "from": 33,
+              "to": 38,
+              "points": 8,
+              "id": 169
+            },
+            "170": {
+              "from": 34,
+              "to": 16,
+              "points": 5,
+              "id": 170
+            },
+            "171": {
+              "from": 35,
+              "to": 36,
+              "points": 8,
+              "id": 171
+            },
+            "172": {
+              "from": 37,
+              "to": 34,
+              "points": 8,
+              "id": 172
+            },
+            "173": {
+              "from": 39,
+              "to": 38,
+              "points": 9,
+              "id": 173
+            },
+            "174": {
+              "from": 40,
+              "to": 21,
+              "points": 6,
+              "id": 174
+            },
+            "175": {
+              "from": 40,
+              "to": 38,
+              "points": 5,
+              "id": 175
+            },
+            "176": {
+              "from": 41,
+              "to": 45,
+              "points": 12,
+              "id": 176
+            },
+            "177": {
+              "from": 42,
+              "to": 12,
+              "points": 10,
+              "id": 177
+            },
+            "178": {
+              "from": 42,
+              "to": 43,
+              "points": 8,
+              "id": 178
+            },
+            "179": {
+              "from": 43,
+              "to": 10,
+              "points": 5,
+              "id": 179
+            },
+            "180": {
+              "from": 43,
+              "to": 36,
+              "points": 12,
+              "id": 180
+            },
+            "181": {
+              "from": 43,
+              "to": 37,
+              "points": 6,
+              "id": 181
+            },
+            "182": {
+              "from": 44,
+              "to": 2,
+              "points": 10,
+              "id": 182
+            },
+            "183": {
+              "from": 44,
+              "to": 3,
+              "points": 8,
+              "id": 183
+            },
+            "184": {
+              "from": 44,
+              "to": 26,
+              "points": 12,
+              "id": 184
+            },
+            "185": {
+              "from": 44,
+              "to": 33,
+              "points": 6,
+              "id": 185
+            },
+            "186": {
+              "from": 44,
+              "to": 41,
+              "points": 11,
+              "id": 186
+            },
+            "187": {
+              "from": 46,
+              "to": 7,
+              "points": 6,
+              "id": 187
+            },
+            "188": {
+              "from": 47,
+              "to": 7,
+              "points": 6,
+              "id": 188
+            },
+            "189": {
+              "from": 47,
+              "to": 10,
+              "points": 6,
+              "id": 189
+            }
+          },
+          "2": {
+            "1": {
+              "from": 6,
+              "to": 31,
+              "points": 20,
+              "id": 1
+            },
+            "2": {
+              "from": 11,
+              "to": 41,
+              "points": 21,
+              "id": 2
+            },
+            "3": {
+              "from": 15,
+              "to": 3,
+              "points": 21,
+              "id": 3
+            },
+            "4": {
+              "from": 20,
+              "to": 16,
+              "points": 21,
+              "id": 4
+            },
+            "5": {
+              "from": 22,
+              "to": 13,
+              "points": 20,
+              "id": 5
+            },
+            "6": {
+              "from": 28,
+              "to": 26,
+              "points": 20,
+              "id": 6
+            },
+            "101": {
+              "from": 1,
+              "to": 34,
+              "points": 19,
+              "id": 101
+            },
+            "102": {
+              "from": 6,
+              "to": 31,
+              "points": 20,
+              "id": 102
+            },
+            "103": {
+              "from": 11,
+              "to": 41,
+              "points": 21,
+              "id": 103
+            },
+            "104": {
+              "from": 15,
+              "to": 3,
+              "points": 21,
+              "id": 104
+            },
+            "105": {
+              "from": 17,
+              "to": 2,
+              "points": 16,
+              "id": 105
+            },
+            "106": {
+              "from": 20,
+              "to": 16,
+              "points": 21,
+              "id": 106
+            },
+            "107": {
+              "from": 22,
+              "to": 13,
+              "points": 20,
+              "id": 107
+            },
+            "108": {
+              "from": 23,
+              "to": 39,
+              "points": 20,
+              "id": 108
+            },
+            "109": {
+              "from": 28,
+              "to": 26,
+              "points": 20,
+              "id": 109
+            },
+            "110": {
+              "from": 29,
+              "to": 21,
+              "points": 18,
+              "id": 110
+            },
+            "111": {
+              "from": 30,
+              "to": 36,
+              "points": 17,
+              "id": 111
+            },
+            "112": {
+              "from": 32,
+              "to": 7,
+              "points": 17,
+              "id": 112
+            }
+          }
+        },
+        "bigCities": [],
+        "illustration": 0,
+        "preloadImages": [
+          "destinations-1-0.jpg",
+          "destinations-2-0.jpg"
+        ],
+        "locomotiveUsageRestriction": 0,
+        "minimumPlayerForDoubleRoutes": 4,
+        "multilingualPdfRulesUrl": null,
+        "rulesDifferences": null,
+        "vertical": false,
+        "stations": 3
+      },
+      "players": {
+        "92238204": {
+          "id": "92238204",
+          "score": "4",
+          "playerNo": 2,
+          "trainCarsCount": 7,
+          "destinationsCount": 4,
+          "remainingTrainCarsCount": 42,
+          "remainingStations": 3,
+          "completedDestinations": [],
+          "uncompletedDestinations": [],
+          "color": "41a62a",
+          "color_back": null,
+          "name": "NSW22",
+          "zombie": 0,
+          "eliminated": 0,
+          "is_ai": "0",
+          "beginner": false,
+          "avatar": "_def_2437",
+          "ack": "wait"
+        },
+        "93626536": {
+          "id": "93626536",
+          "score": "1",
+          "playerNo": 3,
+          "trainCarsCount": 9,
+          "destinationsCount": 3,
+          "remainingTrainCarsCount": 44,
+          "remainingStations": 3,
+          "completedDestinations": [],
+          "uncompletedDestinations": [],
+          "color": "0056aa",
+          "color_back": null,
+          "name": "djscenario",
+          "zombie": 0,
+          "eliminated": 0,
+          "is_ai": "0",
+          "beginner": false,
+          "avatar": "_def_2202",
+          "ack": "wait"
+        },
+        "93963117": {
+          "id": "93963117",
+          "score": "2",
+          "playerNo": 4,
+          "trainCarsCount": 6,
+          "destinationsCount": 2,
+          "remainingTrainCarsCount": 43,
+          "remainingStations": 3,
+          "completedDestinations": [],
+          "uncompletedDestinations": [],
+          "color": "ffed00",
+          "color_back": null,
+          "name": "dannyhelada",
+          "zombie": 0,
+          "eliminated": 0,
+          "is_ai": "0",
+          "beginner": false,
+          "avatar": "_def_2038",
+          "ack": "wait"
+        },
+        "99193625": {
+          "id": "99193625",
+          "score": "0",
+          "playerNo": 1,
+          "trainCarsCount": 12,
+          "destinationsCount": 4,
+          "remainingTrainCarsCount": 45,
+          "remainingStations": 3,
+          "completedDestinations": [],
+          "uncompletedDestinations": [],
+          "color": "e3001a",
+          "color_back": null,
+          "name": "serene-gerbil657",
+          "zombie": 0,
+          "eliminated": 0,
+          "is_ai": "0",
+          "beginner": false,
+          "avatar": "_def_2166",
+          "ack": "wait"
+        }
+      },
+      "claimedRoutes": [
+        {
+          "routeId": 25,
+          "playerId": 93963117
+        },
+        {
+          "routeId": 35,
+          "playerId": 93626536
+        },
+        {
+          "routeId": 44,
+          "playerId": 92238204
+        }
+      ],
+      "builtStations": [],
+      "visibleTrainCards": {
+        "1": {
+          "id": 90,
+          "location": "table",
+          "location_arg": 1,
+          "type": 6
+        },
+        "2": {
+          "id": 80,
+          "location": "table",
+          "location_arg": 2,
+          "type": 2
+        },
+        "3": {
+          "id": 96,
+          "location": "table",
+          "location_arg": 3,
+          "type": 5
+        },
+        "4": {
+          "id": 16,
+          "location": "table",
+          "location_arg": 4,
+          "type": 0
+        },
+        "5": {
+          "id": 97,
+          "location": "table",
+          "location_arg": 5,
+          "type": 8
+        }
+      },
+      "handTrainCars": [],
+      "handDestinations": [],
+      "completedDestinations": [],
+      "trainCarDeckCount": 60,
+      "destinationDeckCount": 28,
+      "trainCarDeckMaxCount": 110,
+      "destinationDeckMaxCount": 46,
+      "isGlobetrotterBonusActive": false,
+      "isLongestPathBonusActive": true,
+      "showTurnOrder": false,
+      "lastTurn": false,
+      "gamestate": {
+        "id": 31,
+        "active_player": "92238204",
+        "args": {
+          "maxHiddenCardsPick": 1,
+          "availableVisibleCards": [
+            {
+              "id": 37,
+              "location": "table",
+              "location_arg": 5,
+              "type": 5
+            },
+            {
+              "id": 79,
+              "location": "table",
+              "location_arg": 1,
+              "type": 3
+            },
+            {
+              "id": 96,
+              "location": "table",
+              "location_arg": 3,
+              "type": 5
+            },
+            {
+              "id": 99,
+              "location": "table",
+              "location_arg": 2,
+              "type": 5
+            },
+            {
+              "id": 108,
+              "location": "table",
+              "location_arg": 4,
+              "type": 8
+            }
+          ]
+        },
+        "type": "activeplayer",
+        "reflexion": {
+          "total": {
+            "92238204": 82,
+            "93626536": "48",
+            "93963117": "68",
+            "99193625": "86"
+          },
+          "initial": {
+            "92238204": 84
+          },
+          "initial_ts": {
+            "92238204": 1775104665397
+          }
+        },
+        "updateGameProgression": 7,
+        "name": "drawSecondCard",
+        "description": "${actplayer} must draw a train car card",
+        "descriptionmyturn": "${you} must draw a train car card",
+        "action": null,
+        "possibleactions": [
+          "actDrawSecondDeckCard",
+          "actDrawSecondTableCard"
+        ],
+        "transitions": [],
+        "initialprivate": null
+      },
+      "tablespeed": "0",
+      "game_result_neutralized": "0",
+      "neutralized_player_id": "0",
+      "playerorder": [
+        99193625,
+        92238204,
+        93626536,
+        93963117
+      ],
+      "gamestates": {
+        "1": {
+          "name": "gameSetup",
+          "type": "manager",
+          "description": "Game setup",
+          "descriptionmyturn": "",
+          "action": "stGameSetup",
+          "args": null,
+          "possibleactions": null,
+          "transitions": {
+            "": 2
+          },
+          "updateGameProgression": false,
+          "initialprivate": null
+        },
+        "10": {
+          "name": "DealInitialDestinations",
+          "type": "game",
+          "description": "",
+          "descriptionmyturn": "",
+          "action": null,
+          "args": null,
+          "possibleactions": [],
+          "transitions": [],
+          "updateGameProgression": false,
+          "initialprivate": null
+        },
+        "21": {
+          "name": "multiChooseInitialDestinations",
+          "type": "multipleactiveplayer",
+          "description": "Other players must choose destination tickets",
+          "descriptionmyturn": "",
+          "action": null,
+          "args": null,
+          "possibleactions": [],
+          "transitions": [],
+          "updateGameProgression": false,
+          "initialprivate": 22
+        },
+        "22": {
+          "name": "privateChooseInitialDestinations",
+          "type": "private",
+          "description": "",
+          "descriptionmyturn": "${you} must choose destination tickets (minimum ${minimum})",
+          "action": null,
+          "args": null,
+          "possibleactions": [
+            "actChooseInitialDestinations"
+          ],
+          "transitions": [],
+          "updateGameProgression": false,
+          "initialprivate": null
+        },
+        "30": {
+          "name": "chooseAction",
+          "type": "activeplayer",
+          "description": "",
+          "descriptionmyturn": "",
+          "action": null,
+          "possibleactions": [
+            "actDrawDeckCards",
+            "actDrawTableCard",
+            "actDrawDestinations",
+            "actClaimRoute",
+            "actBuildStation",
+            "actPass"
+          ],
+          "transitions": {
+            "drawSecondCard": 31,
+            "drawDestinations": 32,
+            "tunnel": 33
+          },
+          "initialprivate": null
+        },
+        "31": {
+          "name": "drawSecondCard",
+          "type": "activeplayer",
+          "description": "${actplayer} must draw a train car card",
+          "descriptionmyturn": "${you} must draw a train car card",
+          "action": null,
+          "possibleactions": [
+            "actDrawSecondDeckCard",
+            "actDrawSecondTableCard"
+          ],
+          "transitions": [],
+          "initialprivate": null
+        },
+        "32": {
+          "name": "chooseAdditionalDestinations",
+          "type": "activeplayer",
+          "description": "${actplayer} must choose destination tickets",
+          "descriptionmyturn": "${you} must choose destination tickets (minimum ${minimum})",
+          "action": null,
+          "args": null,
+          "possibleactions": [
+            "actChooseAdditionalDestinations"
+          ],
+          "transitions": [],
+          "updateGameProgression": false,
+          "initialprivate": null
+        },
+        "33": {
+          "name": "confirmTunnel",
+          "type": "activeplayer",
+          "description": "${actplayer} must confirm tunnel claim using ${extraCards} extra card(s) ${colors}",
+          "descriptionmyturn": "${you} must confirm tunnel claim using ${extraCards} extra card(s) ${colors}",
+          "action": null,
+          "args": null,
+          "possibleactions": [
+            "actClaimTunnel",
+            "actSkipTunnel"
+          ],
+          "transitions": {
+            "nextPlayer": 80
+          },
+          "updateGameProgression": false,
+          "initialprivate": null
+        },
+        "80": {
+          "name": "NextPlayer",
+          "type": "game",
+          "description": "",
+          "descriptionmyturn": "",
+          "action": null,
+          "possibleactions": [],
+          "transitions": [],
+          "initialprivate": null
+        },
+        "98": {
+          "name": "endScore",
+          "type": "game",
+          "description": "",
+          "descriptionmyturn": "",
+          "action": null,
+          "args": null,
+          "possibleactions": [],
+          "transitions": [],
+          "updateGameProgression": false,
+          "initialprivate": null
+        },
+        "99": {
+          "name": "gameEnd",
+          "type": "manager",
+          "description": "End of game",
+          "descriptionmyturn": "",
+          "action": "stGameEnd",
+          "args": "argGameEnd",
+          "possibleactions": null,
+          "transitions": null,
+          "updateGameProgression": false,
+          "initialprivate": null
+        }
+      },
+      "notifications": {
+        "last_packet_id": "58",
+        "move_nbr": "32"
+      },
+      "decision": {
+        "decision_type": "none"
+      }
+    }
+  }
